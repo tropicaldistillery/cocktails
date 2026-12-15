@@ -1,0 +1,1887 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>J.F. Haden’s Video Cocktail Book</title>
+<meta name="description" content="39 bar-quality cocktails made with J.F. Haden’s craft liqueurs: real fruit, real espresso, Miami in a Bottle™. Watch them shaken.">
+<link rel="canonical" href="https://recipes.tropicaldistillery.com/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Tropical Distillery">
+<meta property="og:title" content="J.F. Haden’s Video Cocktail Book"><meta property="og:description" content="39 bar-quality cocktails made with J.F. Haden’s craft liqueurs: real fruit, real espresso, Miami in a Bottle™. Watch them shaken.">
+<meta property="og:url" content="https://recipes.tropicaldistillery.com/"><meta property="og:image" content="https://recipes.tropicaldistillery.com/og-cover.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Josefin+Sans:wght@600;700&display=swap">
+<style>
+/* Layout: a printed 8.5×11 in book (816×1056 px pages) laid on the site's cream; pages reflow to one column on phones.
+   Brand system copied from tropicaldistillery.com: Josefin Sans caps + Inter, cream/navy, pink accent, sunset and Miami gradients. */
+:root {
+  color-scheme: light;
+  --bg: #FFFAF5;          /* site --color-bg */
+  --desk: #F3EAE2;        /* table the pages sit on */
+  --paper: #FFFFFF;
+  --surface: #E8F5FB;     /* site --color-surface */
+  --text: #14203A;        /* site --color-text */
+  --muted: #556078;       /* site --color-muted */
+  --accent: #E84890;      /* site --color-accent */
+  --accent-dark: #C92F74;
+  --deep: #0F2340;        /* site --color-deep */
+  --blush: #FDEDF4;
+  --blue: #50B0E0;
+  --sky: #7FCBEE;
+  --gold: #FFC46B;
+  --chip-ink: #1D5F82;
+  --on-deep: #FFFFFF;
+  --on-deep-soft: rgba(255, 255, 255, .8);
+  --on-deep-faint: rgba(255, 255, 255, .62);
+  --line: rgba(20, 32, 58, .14);
+  --grad-sunset: linear-gradient(120deg, #E84890 0%, #F7926A 55%, #FFC46B 100%);
+  --grad-miami: linear-gradient(90deg, #E84890 0%, #50B0E0 100%);
+  --font-head: "Josefin Sans", "Futura", "Century Gothic", system-ui, sans-serif;
+  --font-body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --page-w: 816px;
+  --page-h: 1056px;
+  --pad: 56px;
+  --radius: 18px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--desk); }
+body {
+  margin: 0;
+  background: var(--desk);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 30; background: var(--bg);
+}
+img { max-width: 100%; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 10px; }
+
+h1, h2, h3 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.05;
+  letter-spacing: .01em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+/* ---------- screen chrome ---------- */
+.topbar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: color-mix(in srgb, var(--bg) 94%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar__inner {
+  max-width: 1120px; margin: 0 auto;
+  display: flex; align-items: center; gap: 16px;
+  padding-block: 10px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.topbar__brand {
+  display: flex; align-items: center; gap: 10px; flex: none; text-decoration: none;
+  font-family: var(--font-head); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: 15px;
+  padding-top: 3px;
+}
+.topbar__brand img { width: 40px; height: auto; margin-top: -3px; }
+.topbar__chips {
+  flex: 1; min-width: 0; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+  padding-block: 2px;
+}
+.topbar__chips::-webkit-scrollbar { display: none; }
+.navchip {
+  display: inline-flex; align-items: center; gap: 7px; flex: none;
+  min-height: 36px; padding: 0 14px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--paper);
+  font-size: 13.5px; font-weight: 600; text-decoration: none; white-space: nowrap;
+  transition: border-color .2s, background .2s;
+}
+.navchip:hover { border-color: var(--accent); }
+.button {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  min-height: 40px; padding: 0 20px; border-radius: 999px;
+  border: 2px solid var(--accent); background: var(--accent); color: var(--on-deep);
+  font-weight: 700; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none;
+  transition: background .2s, border-color .2s;
+}
+.button:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+
+/* ---------- website-only: page links and age check ---------- */
+.navlink {
+  display: inline-flex; align-items: center; flex: none; min-height: 36px; padding: 0 14px; border-radius: 999px;
+  border: 1.5px solid var(--deep); color: var(--deep); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.navlink:hover { background: var(--deep); color: var(--on-deep); }
+.agegate { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: rgba(15, 35, 64, .94);
+  padding: max(24px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.agegate[hidden] { display: none; }
+.agegate__card { width: min(100%, 440px); background: var(--deep); color: var(--on-deep); border: 1px solid rgba(255, 255, 255, .14); border-radius: 24px; padding: 32px 26px; text-align: center; display: grid; gap: 10px; justify-items: center; }
+.agegate__card img { width: 72px; height: auto; }
+.agegate__card h2 { font-size: clamp(28px, 7vw, 36px); color: var(--on-deep); padding-top: 4px; }
+.agegate__card p { margin: 0; color: var(--on-deep-soft); }
+.agegate__btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+.agegate__no { min-height: 40px; padding: 0 20px; border-radius: 999px; border: 2px solid var(--on-deep-soft); background: transparent; color: var(--on-deep); font: 700 13px var(--font-body); letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
+.agegate__msg { color: var(--gold) !important; font-weight: 600; }
+.agegate__fine { font-size: 12px; color: var(--on-deep-faint) !important; }
+@media print { .agegate, .navlink { display: none !important; } }
+
+/* ---------- book & page frame ---------- */
+.book {
+  display: grid; grid-template-columns: minmax(0, var(--page-w)); justify-content: center; gap: 40px;
+  padding-block: 40px 80px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.page {
+  width: 100%; max-width: var(--page-w); height: var(--page-h);
+  position: relative; overflow: hidden; min-width: 0;
+  display: flex; flex-direction: column;
+  background: var(--bg);
+  box-shadow: 0 1px 0 var(--line), 0 24px 60px rgba(15, 35, 64, .14);
+  scroll-margin-top: 76px;
+}
+.inner { padding: 44px var(--pad) 34px; }
+
+.eyebrow {
+  font-size: 12.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--accent); margin: 0 0 10px;
+}
+.eyebrow--sky { color: var(--sky); }
+.eyebrow--flavor { color: color-mix(in srgb, var(--flavor) 62%, var(--text)); }
+.inner h2 { font-size: 44px; margin-bottom: 14px; color: var(--deep); }
+.lede { font-size: 17px; color: var(--muted); max-width: 60ch; margin: 0; }
+.label {
+  font-family: var(--font-body); font-size: 11.5px; font-weight: 700; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--accent-dark); margin: 0 0 10px;
+}
+.small { font-size: 12.5px; color: var(--muted); margin: 6px 0 0; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--flavor, var(--accent)); flex: none; }
+.chip {
+  display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px;
+  background: var(--surface); color: var(--chip-ink); font-size: 12.5px; font-weight: 700; white-space: nowrap;
+}
+.chip--blush { background: var(--blush); color: var(--accent-dark); }
+.chip--count { background: var(--deep); color: var(--on-deep); }
+.chip--reel { background: var(--grad-sunset); color: var(--on-deep); }
+
+.runhead {
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  font-size: 11.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+  padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 28px;
+}
+.runhead__left { display: inline-flex; align-items: center; gap: 8px; color: var(--text); }
+.pagefoot {
+  margin-top: auto; display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 12px; color: var(--muted); padding-top: 14px;
+}
+.folio { font-family: var(--font-head); font-weight: 700; font-size: 16px; color: var(--text); letter-spacing: .04em; }
+
+/* ---------- cover ---------- */
+.cover { background: var(--deep); color: var(--on-deep); }
+.announce {
+  background: var(--grad-miami); color: var(--on-deep); font-weight: 600; font-size: 13px;
+  text-align: center; padding: 9px 16px; letter-spacing: .02em; flex: none;
+}
+.announce--sunset { background: var(--grad-sunset); }
+.cover__body { padding: 40px var(--pad) 0; position: relative; z-index: 2; }
+.cover__brand {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 48px;
+  font-family: var(--font-head); font-weight: 700; text-transform: uppercase; letter-spacing: .14em; font-size: 15px;
+}
+.cover__brand .palm { width: 54px; height: auto; }
+.cover__title { font-size: 86px; line-height: .94; display: flex; flex-direction: column; max-width: 620px; margin: 4px 0 22px; }
+.cover__grad { display: block; width: 100%; max-width: 620px; height: auto; overflow: visible; margin-top: .06em; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.grad { background: var(--grad-sunset); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .04em; }
+.cover__sub { font-size: 19px; color: var(--on-deep-soft); max-width: 32ch; margin: 0; }
+.cover__stage { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.sun {
+  position: absolute; left: 50%; bottom: -250px; width: 640px; height: 640px; transform: translateX(-50%);
+  border-radius: 50%; background: var(--grad-sunset);
+}
+.sun::after {
+  content: ""; position: absolute; inset: 52% 0 0 0;
+  background: repeating-linear-gradient(to bottom, transparent 0 20px, var(--deep) 20px 27px);
+}
+.cover__bottles {
+  position: absolute; left: 0; right: 0; bottom: 22px; z-index: 2;
+  display: flex; justify-content: center; align-items: flex-end;
+}
+.cover__bottles img { height: 340px; width: auto; margin: 0 -12px; filter: drop-shadow(0 16px 16px rgba(0, 0, 0, .35)); }
+.sticker {
+  position: absolute; top: 10px; right: 40px; z-index: 3;
+  width: 128px; height: 128px; border-radius: 50%; display: grid; place-content: center; text-align: center;
+  background: var(--deep); color: var(--on-deep); border: 3px solid var(--on-deep);
+  font-family: var(--font-head); font-weight: 700; font-size: 13px; line-height: 1.1; letter-spacing: .08em; text-transform: uppercase;
+  transform: rotate(-12deg); box-shadow: 0 10px 30px rgba(15, 35, 64, .4);
+}
+.sticker b { display: block; font-size: 46px; line-height: 1; color: var(--gold); letter-spacing: .02em; }
+.cover__foot {
+  position: relative; z-index: 3; display: flex; justify-content: space-between; gap: 12px;
+  padding: 16px var(--pad) 20px; background: var(--deep);
+  font-size: 12px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--on-deep-faint);
+}
+
+/* ---------- welcome ---------- */
+.welcome__intro h2 { font-size: 46px; }
+.steps3 { list-style: none; padding: 0; margin: 26px 0 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.steps3 li { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 20px 22px; }
+.steps3__n {
+  display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%;
+  background: var(--grad-sunset); color: var(--on-deep);
+  font-family: var(--font-head); font-weight: 700; font-size: 18px; padding-top: 3px; box-sizing: border-box; margin-bottom: 14px;
+}
+.steps3 h3 { font-size: 22px; margin-bottom: 6px; color: var(--deep); }
+.steps3 p { margin: 0; font-size: 15px; color: var(--muted); }
+.story {
+  position: relative; overflow: hidden; flex: 1; min-height: 0;
+  display: grid; grid-template-columns: 1.05fr .95fr; align-items: end;
+  background: var(--deep); color: var(--on-deep); border-radius: 24px;
+}
+.story::before {
+  content: ""; position: absolute; right: -90px; top: -90px; width: 280px; height: 280px; border-radius: 50%;
+  border: 30px solid rgba(232, 72, 144, .28);
+}
+.story__text { position: relative; padding: 34px 0 34px 34px; align-self: center; }
+.story h2 { font-size: 38px; color: var(--on-deep); margin-bottom: 12px; }
+.story p { color: var(--on-deep-soft); font-size: 15.5px; margin: 0; }
+.facts { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.facts li { border-radius: 999px; padding: 6px 12px; background: rgba(255, 255, 255, .1); font-size: 12.5px; font-weight: 600; }
+.facts li::before { content: "✓  "; color: var(--sky); }
+.story__img { position: relative; display: block; width: 100%; height: auto; max-height: 100%; object-fit: contain; object-position: bottom; }
+
+/* ---------- contents ---------- */
+.toc__front { list-style: none; padding: 0; margin: 14px 0 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0 28px; }
+.toc__front a {
+  display: flex; align-items: baseline; gap: 8px; text-decoration: none; padding: 6px 0;
+  font-family: var(--font-head); font-weight: 700; text-transform: uppercase; font-size: 18px;
+}
+.toc__lead { flex: 1; min-width: 12px; border-bottom: 2px dotted rgba(20, 32, 58, .28); transform: translateY(-4px); }
+.toc__pg { font-family: var(--font-body); font-variant-numeric: tabular-nums; font-weight: 600; color: var(--muted); font-size: 14px; }
+.toc__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.toc__block {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding: 16px 16px 14px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none;
+  transition: transform .2s, box-shadow .2s;
+}
+.toc__block:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(20, 32, 58, .1); }
+.toc__block img { display: none; }
+.toc__block > div { min-width: 0; }
+.toc__block h3 { display: flex; align-items: center; gap: 8px; font-size: 18px; margin-bottom: 8px; padding-top: 2px; color: var(--deep); }
+.toc__block h3 .toc__pg { margin-left: auto; }
+.toc__block ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 3px; font-size: 13.5px; line-height: 1.4; }
+.toc__block li { display: flex; align-items: baseline; gap: 8px; }
+
+/* ---------- lineup ---------- */
+.flav__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+.flav { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+.flav__visual {
+  height: 158px; display: flex; justify-content: center; align-items: flex-end; padding-top: 10px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--flavor) 30%, var(--paper)), color-mix(in srgb, var(--flavor) 8%, var(--bg)));
+}
+.flav__visual img { height: 148px; width: auto; filter: drop-shadow(0 8px 10px rgba(20, 32, 58, .18)); }
+.flav__body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 4px; }
+.flav__body h3 { font-size: 21px; margin-top: 8px; padding-top: 2px; color: var(--deep); }
+.flav__meta { font-size: 12.5px; color: var(--muted); margin: 0; font-weight: 600; }
+.flav__body p:last-child { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.45; }
+.pill { align-self: flex-start; border-radius: 999px; padding: 4px 10px; background: var(--surface); color: var(--chip-ink); font-size: 11.5px; font-weight: 700; }
+
+/* ---------- basics ---------- */
+.basics__grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; margin-top: 18px; }
+.basics__col { min-width: 0; }
+.gloss { margin: 0 0 26px; display: grid; gap: 12px; }
+.gloss div { display: grid; grid-template-columns: 136px 1fr; gap: 12px; align-items: baseline; }
+.gloss dt { margin: 0; }
+.gloss dd { margin: 0; font-size: 14.5px; color: var(--muted); }
+.conv { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; background: var(--paper); border-radius: var(--radius); overflow: hidden; box-shadow: 0 0 0 1px var(--line); }
+.conv th, .conv td { padding: 8px 18px; text-align: left; border-bottom: 1px solid var(--line); font-size: 15px; }
+.conv th { font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); background: var(--surface); }
+.conv td:first-child { font-weight: 700; }
+.conv th:last-child, .conv td:last-child { text-align: right; }
+.conv tr:last-child td { border-bottom: 0; }
+.howto { margin-top: 22px; }
+.howto p { margin: 0; font-size: 14.5px; color: var(--muted); }
+
+/* ---------- chapter opener ---------- */
+.chapter {
+  display: grid; grid-template-columns: 1fr 300px; grid-template-rows: auto 1fr auto;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--flavor) 18%, var(--bg)) 0%, var(--bg) 72%);
+}
+.chapter__band { grid-column: 1 / -1; height: 12px; background: var(--flavor); }
+.chapter__body { grid-column: 1; grid-row: 2; padding: 72px 0 0 var(--pad); min-width: 0; }
+.chapter__jf { font-family: var(--font-head); font-weight: 700; text-transform: uppercase; font-size: 26px; letter-spacing: .06em; margin: 6px 0 0; }
+.chapter__title { font-size: 78px; line-height: .92; color: var(--deep); margin: 6px 0 18px; padding-top: 4px; }
+.chapter__meta { font-weight: 600; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 22px; }
+.chapter__notes { font-size: 21px; line-height: 1.42; margin: 0 0 10px; max-width: 26ch; }
+.chapter__great { font-size: 15.5px; color: var(--muted); margin: 0 0 32px; max-width: 40ch; }
+.chapter__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; max-width: 400px; }
+.chapter__list a {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 11px 18px; background: var(--paper); border: 1px solid var(--line); border-radius: 999px;
+  text-decoration: none; font-weight: 600; font-size: 15px;
+  transition: border-color .2s;
+}
+.chapter__list a:hover { border-color: var(--flavor); }
+.chapter__stage { grid-column: 2; grid-row: 2; position: relative; }
+.chapter__sun {
+  position: absolute; left: 50%; top: 46%; width: 400px; height: 400px; transform: translate(-46%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--flavor) 70%, var(--paper)) 0%, var(--flavor) 70%);
+}
+.chapter__stage img {
+  position: absolute; left: 50%; bottom: 40px; transform: translateX(-56%);
+  height: 640px; width: auto; filter: drop-shadow(0 20px 24px rgba(20, 32, 58, .28));
+}
+.pagefoot--chapter { grid-column: 1 / -1; grid-row: 3; padding: 14px var(--pad) 30px; }
+
+/* ---------- recipe ---------- */
+.recipe__top { display: grid; grid-template-columns: 328px 1fr; gap: 34px; align-items: center; }
+.recipe__photo {
+  display: block; width: 328px; height: 410px; object-fit: cover; border-radius: var(--radius);
+  box-shadow: 0 18px 40px rgba(20, 32, 58, .14);
+}
+.recipe__intro { min-width: 0; }
+.recipe__made {
+  display: inline-flex; align-items: center; gap: 8px; margin: 0;
+  font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+}
+.recipe__made::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--flavor); flex: none; }
+.recipe__title { font-size: 50px; line-height: .98; margin: 14px 0 16px; padding-top: 4px; color: var(--deep); }
+.recipe__desc { font-size: 17px; line-height: 1.55; margin: 0 0 18px; }
+.recipe__chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.recipe__bottom {
+  display: grid; grid-template-columns: .95fr 1.05fr; gap: 38px;
+  margin-top: 32px; padding-top: 26px; border-top: 1px solid var(--line);
+}
+.recipe__ing, .recipe__method { min-width: 0; }
+.ing { list-style: none; padding: 0; margin: 0; }
+.ing li {
+  display: grid; grid-template-columns: 80px 1fr; gap: 8px; align-items: baseline;
+  padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: 15px; line-height: 1.35;
+}
+.amt { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ing li.brand .item { font-weight: 700; color: var(--deep); }
+.hl {
+  background: color-mix(in srgb, var(--flavor) 24%, transparent); padding: 1px 6px; margin-left: -6px; border-radius: 6px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.garnish { margin: 16px 0 0; font-size: 15px; }
+.garnish .label { display: block; margin-bottom: 4px; }
+.method { list-style: none; counter-reset: step; padding: 0; margin: 0; display: grid; gap: 12px; }
+.method li { counter-increment: step; display: grid; grid-template-columns: 28px 1fr; gap: 12px; font-size: 15px; line-height: 1.5; }
+.method li::before {
+  content: counter(step); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: var(--on-deep); box-sizing: border-box; padding-top: 2px;
+  font-family: var(--font-head); font-weight: 700; font-size: 14px;
+}
+.tip { margin-top: 20px; background: var(--blush); border-radius: 14px; padding: 14px 16px; }
+.tip p { margin: 0; font-size: 14.5px; }
+.tip .label { margin-bottom: 4px; }
+
+/* ---------- watch & pour (video edition) ---------- */
+.reel__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 20px; }
+.reel { position: relative; margin: 0; aspect-ratio: 9 / 14; max-width: 100%; border-radius: var(--radius); overflow: hidden; background: var(--deep); }
+.reel__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.reel figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; display: grid; gap: 3px; padding: 40px 10px 10px;
+  background: linear-gradient(180deg, transparent, rgba(15, 35, 64, .9) 55%); color: var(--on-deep);
+}
+.reel__title { font-family: var(--font-head); font-weight: 700; text-transform: uppercase; font-size: 14.5px; line-height: 1.1; padding-top: 2px; }
+.reel__flavor { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 600; color: var(--on-deep-soft); }
+.reel__cta {
+  justify-self: start; margin-top: 4px; padding: 5px 10px; border-radius: 999px;
+  background: var(--paper); color: var(--deep); font-size: 11px; font-weight: 700; text-decoration: none;
+}
+.reel__cta--ig { background: transparent; color: var(--on-deep); box-shadow: inset 0 0 0 1px var(--on-deep-soft); }
+.recipe__video { object-fit: cover; background: var(--deep); }
+
+/* ---------- video-book PDF: stills with play marks and QR links ---------- */
+.recipe__media { position: relative; display: block; width: 328px; }
+.play { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: rgba(15, 35, 64, .74); border: 2px solid var(--on-deep); }
+.play::after { content: ""; position: absolute; left: 22px; top: 16px; border-style: solid; border-width: 12px 0 12px 19px; border-color: transparent transparent transparent var(--on-deep); }
+.reel > a { position: absolute; inset: 0; display: block; }
+.reel .play { width: 44px; height: 44px; margin: -40px 0 0 -22px; }
+.reel .play::after { left: 16px; top: 11px; border-width: 9px 0 9px 14px; }
+.watch-qr { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.qr-sm { flex: none; width: 66px; height: 66px; padding: 4px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+.watch-qr p { margin: 0; font-size: 13px; line-height: 1.4; color: var(--muted); }
+.watch-qr strong { color: var(--deep); }
+.watch-qr a { color: var(--accent-dark); font-weight: 700; }
+
+/* ---------- notes ---------- */
+.notecard { margin-top: 22px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px 26px; display: grid; gap: 14px; }
+.notecard__row { display: flex; align-items: flex-end; gap: 14px; }
+.notecard__row .label { margin: 0; white-space: nowrap; }
+.rule { display: block; height: 30px; border-bottom: 1px solid var(--line); }
+.rule--inline { flex: 1; height: 22px; }
+.notecard__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 8px; }
+.notecard__cols .label { display: block; margin: 0; }
+
+/* ---------- back cover ---------- */
+.back { background: var(--deep); color: var(--on-deep); }
+.back__body { flex: 1; min-height: 0; padding: 72px var(--pad) 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.back .palm { width: 96px; height: auto; margin-bottom: 28px; }
+.back h2 { font-size: 56px; color: var(--on-deep); margin-bottom: 14px; max-width: 13ch; }
+.back__body > p { font-size: 18px; color: var(--on-deep-soft); max-width: 40ch; margin: 0 0 32px; }
+.back__qr { display: flex; align-items: center; gap: 20px; background: var(--paper); color: var(--text); border-radius: var(--radius); padding: 14px 24px 14px 14px; text-align: left; }
+.qr { display: block; width: 112px; height: 112px; }
+.back__url { font-family: var(--font-head); font-weight: 700; text-transform: uppercase; font-size: 22px; margin: 0; padding-top: 3px; }
+.back__bottles { margin-top: auto; display: flex; justify-content: center; align-items: flex-end; }
+.back__bottles img { height: 250px; width: auto; margin: 0 -10px; filter: drop-shadow(0 14px 14px rgba(0, 0, 0, .35)); }
+.back__legal { padding: 18px var(--pad) 18px; text-align: center; font-size: 12px; color: var(--on-deep-faint); border-top: 1px solid rgba(255, 255, 255, .12); }
+.back__legal p { margin: 2px 0; }
+
+/* ---------- phones & small tablets (screen only, so print keeps the book layout) ---------- */
+@media screen and (max-width: 860px) {
+  .book { gap: 24px; padding-block: 20px 48px; }
+  .page { height: auto; }
+  .inner { padding: 28px 20px 24px; }
+  .inner h2 { font-size: clamp(30px, 8vw, 44px); }
+  .topbar__brand span { display: none; }
+  .topbar__inner { flex-wrap: wrap; row-gap: 8px; }
+  .topbar__chips { order: 3; flex-basis: 100%; }
+  .topbar .button { margin-left: auto; }
+
+  .cover__body { padding: 30px 20px 0; }
+  .cover__brand { margin-bottom: 30px; }
+  .cover__title { font-size: clamp(46px, 13vw, 86px); }
+  .cover__sub { font-size: 17px; }
+  .cover__stage { flex: none; height: 330px; }
+  .sun { width: 440px; height: 440px; bottom: -190px; }
+  .cover__bottles img { height: 210px; margin: 0 -9px; }
+  .sticker { width: 96px; height: 96px; top: 6px; right: 16px; font-size: 10px; }
+  .sticker b { font-size: 32px; }
+  .cover__foot { flex-direction: column; gap: 4px; padding: 14px 20px 18px; }
+
+  .welcome__intro h2 { font-size: clamp(30px, 8vw, 46px); }
+  .steps3 { grid-template-columns: 1fr; }
+  .story { grid-template-columns: minmax(0, 1fr); }
+  .story__text { padding: 28px 24px 8px; }
+  .story h2 { font-size: 32px; }
+  .story__img { width: min(340px, 100%); max-height: none; justify-self: center; }
+
+  .toc__front, .toc__grid { grid-template-columns: 1fr; }
+  .flav__grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .basics__grid { grid-template-columns: 1fr; gap: 8px; }
+  .gloss div { grid-template-columns: 1fr; gap: 6px; }
+
+  .chapter { grid-template-columns: 1fr; grid-template-rows: auto auto auto auto; }
+  .chapter__body { padding: 34px 20px 0; }
+  .chapter__title { font-size: clamp(48px, 14vw, 78px); }
+  .chapter__notes { font-size: 19px; }
+  .chapter__stage { grid-column: 1; grid-row: 3; height: 360px; }
+  .chapter__sun { width: 300px; height: 300px; top: 50%; transform: translate(-50%, -50%); }
+  .chapter__stage img { height: 320px; bottom: 20px; transform: translateX(-50%); }
+  .pagefoot--chapter { grid-row: 4; padding: 10px 20px 22px; }
+
+  .recipe__top { grid-template-columns: 1fr; gap: 22px; }
+  .recipe__photo { width: 100%; height: auto; aspect-ratio: 4 / 5; max-width: 420px; }
+  .recipe__title { font-size: clamp(34px, 9.5vw, 50px); }
+  .recipe__bottom { grid-template-columns: 1fr; gap: 28px; margin-top: 26px; }
+  .pagefoot { margin-top: 28px; }
+
+  .notecard__cols { grid-template-columns: 1fr; }
+  .reel__grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .reel__title { font-size: 15px; }
+  .back__body { padding: 44px 20px 0; }
+  .back h2 { font-size: clamp(36px, 10vw, 56px); }
+  .back__qr { flex-direction: column; text-align: center; padding: 16px 20px; }
+  .back__bottles { margin-top: 36px; }
+  .back__bottles img { height: 150px; margin: 0 -6px; }
+  .back__legal { padding: 16px 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+/* ---------- print: one book page per sheet ---------- */
+@page { size: 8.5in 11in; margin: 0; }
+@media print {
+  html, body { background: var(--paper); }
+  body::before, .topbar { display: none; }
+  .book { display: block; padding: 0; }
+  .page { width: 8.5in; height: 11in; max-width: none; box-shadow: none; margin: 0; break-after: page; page-break-after: always; }
+  .page:last-child { break-after: auto; page-break-after: auto; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .recipe__photo, .toc__block, .steps3 li { box-shadow: none; }
+}
+
+</style></head><body><header class="topbar"><div class="topbar__inner">
+  <a class="topbar__brand" href="#cover"><img src="img/palm.png" alt="" width="44" height="32"><span>J.F. Haden’s Cocktail Book</span></a>
+  <nav class="topbar__chips" aria-label="Chapters"><a class="navchip" href="#contents">Contents</a><a class="navchip" href="#espresso" style="--flavor:#4A2C20"><span class="dot"></span>Espresso</a><a class="navchip" href="#mango" style="--flavor:#EE8A2A"><span class="dot"></span>Mango</a><a class="navchip" href="#lychee" style="--flavor:#D9819B"><span class="dot"></span>Lychee</a><a class="navchip" href="#key-lime" style="--flavor:#7DB63A"><span class="dot"></span>Key Lime Pie</a><a class="navchip" href="#citrus" style="--flavor:#E9A92B"><span class="dot"></span>Citrus</a><a class="navchip" href="#orange" style="--flavor:#E58E4E"><span class="dot"></span>Orange</a></nav>
+  <a class="navlink" href="/book/">Photo book</a><a class="navlink" href="/pdf/JF-Hadens-Video-Cocktail-Book.pdf">PDF</a>
+  <a class="button" href="https://tropicaldistillery.com/collections/jfhadens" target="_blank" rel="noopener">Shop</a>
+</div></header><main class="book">
+<section class="page cover" id="cover" aria-label="Cover">
+  <div class="announce">Miami in a Bottle™ · Made with real fruit and real espresso</div>
+  <div class="cover__body">
+    <div class="cover__brand"><img class="palm" src="img/palm.png" alt="" width="221" height="160"><span>Tropical Distillery</span></div>
+    <p class="eyebrow eyebrow--sky">The Video Edition</p>
+    <h1 class="cover__title"><span class="cover__jf">J.F. Haden’s</span><span class="sr-only">Cocktail Book</span><img class="cover__grad" src="img/cover-title.png" alt="" width="620" height="166"></h1>
+    <p class="cover__sub">39 bar-quality cocktails made with real fruit and real espresso.</p>
+  </div>
+  <div class="cover__stage">
+    <div class="sun"></div>
+    <div class="cover__bottles"><img src="img/bottle-espresso.webp" alt="J.F. Haden’s Espresso" width="206" height="700"><img src="img/bottle-mango.webp" alt="J.F. Haden’s Mango" width="206" height="700"><img src="img/bottle-lychee.webp" alt="J.F. Haden’s Lychee" width="206" height="700"><img src="img/bottle-key-lime.webp" alt="J.F. Haden’s Key Lime Pie" width="206" height="700"><img src="img/bottle-citrus.webp" alt="J.F. Haden’s Citrus" width="206" height="700"><img src="img/bottle-orange.webp" alt="J.F. Haden’s Orange" width="206" height="700"></div>
+    <div class="sticker"><b>39</b>Recipes</div>
+  </div>
+  <div class="cover__foot"><span>Crafted in Miami · Owned by the Pouncey Twins</span><span>tropicaldistillery.com</span></div>
+</section>
+<section class="page inner welcome" id="welcome" aria-label="Welcome">
+  <div class="runhead"><span class="runhead__left">Welcome</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="welcome__intro">
+    <p class="eyebrow">Your Go-To Cocktail Solution</p>
+    <h2>Bar-Quality Cocktails, Minus the Bar</h2>
+    <p class="lede">Every J.F. Haden’s liqueur is made with real fruit or real espresso, so the flavor is already in the bottle. Add your favorite spirit or mixer and you’re a shake away from a margarita, martini or spritz.</p>
+  </div>
+  <ol class="steps3">
+    <li><span class="steps3__n">1</span><h3>Pour</h3><p>Add 1 to 1½ oz of your favorite J.F. Haden’s flavor.</p></li>
+    <li><span class="steps3__n">2</span><h3>Mix</h3><p>Pair it with tequila, vodka, rum, prosecco or soda.</p></li>
+    <li><span class="steps3__n">3</span><h3>Shake &amp; Sip</h3><p>Shake with ice and serve up, on the rocks or frozen.</p></li>
+  </ol>
+  <div class="story">
+    <div class="story__text">
+      <p class="eyebrow eyebrow--sky">Our Story</p>
+      <h2>Miami in a Bottle™</h2>
+      <p>Small-batch craft liqueurs made in Miami with real ingredients and unlimited cocktail possibilities. Tropical Distillery is owned by former NFL stars Mike and Maurkice Pouncey.</p>
+      <ul class="facts">
+        <li>Small-batch craft liqueurs</li>
+        <li>Batch- and bottle-numbered labels</li>
+        <li>Born and bottled in the 305</li>
+      </ul>
+    </div>
+    <img class="story__img" src="img/pouncey-twins-jf-hadens-liqueur.webp" alt="Mike and Maurkice Pouncey holding bottles of J.F. Haden’s" width="1100" height="1079">
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">02</span></div>
+</section>
+<section class="page inner contents" id="contents" aria-label="Contents">
+  <div class="runhead"><span class="runhead__left">Contents</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <p class="eyebrow">Contents</p>
+  <h2>What’s Inside</h2>
+  <ul class="toc__front">
+    <li><a href="#watch"><span class="toc__name">Watch &amp; Pour</span><span class="toc__lead"></span><span class="toc__pg">04</span></a></li>
+    <li><a href="#lineup"><span class="toc__name">Meet the Lineup</span><span class="toc__lead"></span><span class="toc__pg">06</span></a></li>
+    <li><a href="#basics"><span class="toc__name">Bar Basics</span><span class="toc__lead"></span><span class="toc__pg">07</span></a></li>
+  </ul>
+  <div class="toc__grid"><a class="toc__block" href="#espresso" style="--flavor:#4A2C20">
+      <img src="img/bottle-espresso.webp" alt="" width="60" height="203">
+      <div><h3><span class="dot"></span>Espresso<span class="toc__pg">08</span></h3><ul><li><span class="toc__name">Iced Coffee</span><span class="toc__lead"></span><span class="toc__pg">09</span></li><li><span class="toc__name">Affogato</span><span class="toc__lead"></span><span class="toc__pg">10</span></li><li><span class="toc__name">Espresso Tonic</span><span class="toc__lead"></span><span class="toc__pg">11</span></li><li><span class="toc__name">Espresso Martini</span><span class="toc__lead"></span><span class="toc__pg">12</span></li><li><span class="toc__name">Chocolate Espresso Martini</span><span class="toc__lead"></span><span class="toc__pg">13</span></li><li><span class="toc__name">J.F. Haden’s Fluffy Espresso</span><span class="toc__lead"></span><span class="toc__pg">14</span></li></ul></div></a><a class="toc__block" href="#mango" style="--flavor:#EE8A2A">
+      <img src="img/bottle-mango.webp" alt="" width="60" height="203">
+      <div><h3><span class="dot"></span>Mango<span class="toc__pg">15</span></h3><ul><li><span class="toc__name">Tropical Sunset</span><span class="toc__lead"></span><span class="toc__pg">16</span></li><li><span class="toc__name">Spicy Mango Margarita</span><span class="toc__lead"></span><span class="toc__pg">17</span></li><li><span class="toc__name">Golden Hour Martini</span><span class="toc__lead"></span><span class="toc__pg">18</span></li><li><span class="toc__name">Mango Spritz</span><span class="toc__lead"></span><span class="toc__pg">19</span></li><li><span class="toc__name">Mango Mojito</span><span class="toc__lead"></span><span class="toc__pg">20</span></li><li><span class="toc__name">Mango Silk Margarita</span><span class="toc__lead"></span><span class="toc__pg">21</span></li><li><span class="toc__name">Mango Caipirinha</span><span class="toc__lead"></span><span class="toc__pg">22</span></li></ul></div></a><a class="toc__block" href="#lychee" style="--flavor:#D9819B">
+      <img src="img/bottle-lychee.webp" alt="" width="60" height="203">
+      <div><h3><span class="dot"></span>Lychee<span class="toc__pg">23</span></h3><ul><li><span class="toc__name">Pink Lotus</span><span class="toc__lead"></span><span class="toc__pg">24</span></li><li><span class="toc__name">Lychee Ruby Slipper</span><span class="toc__lead"></span><span class="toc__pg">25</span></li><li><span class="toc__name">Lychee Martini</span><span class="toc__lead"></span><span class="toc__pg">26</span></li><li><span class="toc__name">Lychee Sunset</span><span class="toc__lead"></span><span class="toc__pg">27</span></li><li><span class="toc__name">Lychee Sangria</span><span class="toc__lead"></span><span class="toc__pg">28</span></li><li><span class="toc__name">Lychee Garden Spritz</span><span class="toc__lead"></span><span class="toc__pg">29</span></li><li><span class="toc__name">Peachy Lychee</span><span class="toc__lead"></span><span class="toc__pg">30</span></li><li><span class="toc__name">Lychee Peach Brûlée</span><span class="toc__lead"></span><span class="toc__pg">31</span></li></ul></div></a><a class="toc__block" href="#key-lime" style="--flavor:#7DB63A">
+      <img src="img/bottle-key-lime.webp" alt="" width="60" height="203">
+      <div><h3><span class="dot"></span>Key Lime Pie<span class="toc__pg">32</span></h3><ul><li><span class="toc__name">Frozen Key Lime Pie Martini</span><span class="toc__lead"></span><span class="toc__pg">33</span></li><li><span class="toc__name">Key Lime Colada</span><span class="toc__lead"></span><span class="toc__pg">34</span></li><li><span class="toc__name">Key Lime Pie Margarita</span><span class="toc__lead"></span><span class="toc__pg">35</span></li><li><span class="toc__name">Key Lime Pie Shooters</span><span class="toc__lead"></span><span class="toc__pg">36</span></li></ul></div></a><a class="toc__block" href="#citrus" style="--flavor:#E9A92B">
+      <img src="img/bottle-citrus.webp" alt="" width="60" height="203">
+      <div><h3><span class="dot"></span>Citrus<span class="toc__pg">37</span></h3><ul><li><span class="toc__name">Citrus Sidecar</span><span class="toc__lead"></span><span class="toc__pg">38</span></li><li><span class="toc__name">Lemon Drop Martini</span><span class="toc__lead"></span><span class="toc__pg">39</span></li><li><span class="toc__name">Citrus Punch</span><span class="toc__lead"></span><span class="toc__pg">40</span></li><li><span class="toc__name">Citrus Margarita</span><span class="toc__lead"></span><span class="toc__pg">41</span></li><li><span class="toc__name">Citrus Cooler</span><span class="toc__lead"></span><span class="toc__pg">42</span></li><li><span class="toc__name">Citrus Paloma</span><span class="toc__lead"></span><span class="toc__pg">43</span></li></ul></div></a><a class="toc__block" href="#orange" style="--flavor:#E58E4E">
+      <img src="img/bottle-orange.webp" alt="" width="60" height="203">
+      <div><h3><span class="dot"></span>Orange<span class="toc__pg">44</span></h3><ul><li><span class="toc__name">Cosmopolitan</span><span class="toc__lead"></span><span class="toc__pg">45</span></li><li><span class="toc__name">Orange Spritz</span><span class="toc__lead"></span><span class="toc__pg">46</span></li><li><span class="toc__name">Cinnamon Orange Martini</span><span class="toc__lead"></span><span class="toc__pg">47</span></li><li><span class="toc__name">Orange Gold Sour</span><span class="toc__lead"></span><span class="toc__pg">48</span></li><li><span class="toc__name">Chocolate Orange Manhattan</span><span class="toc__lead"></span><span class="toc__pg">49</span></li><li><span class="toc__name">Fernet Orange Fizz</span><span class="toc__lead"></span><span class="toc__pg">50</span></li><li><span class="toc__name">French 75, Reimagined</span><span class="toc__lead"></span><span class="toc__pg">51</span></li><li><span class="toc__name">Golden Citrus Spritz</span><span class="toc__lead"></span><span class="toc__pg">52</span></li></ul></div></a></div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">03</span></div>
+</section>
+<section class="page inner watch" id="watch" aria-label="Watch and Pour">
+  <div class="runhead"><span class="runhead__left">Watch &amp; Pour</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <p class="eyebrow">Watch &amp; Pour</p>
+  <h2>See Them Shaken</h2>
+  <p class="lede">15 cocktails from our reels, made with real J.F. Haden’s. Tap a drink to jump to its recipe.</p>
+  
+  <div class="reel__grid"><figure class="reel" style="--flavor:#4A2C20">
+  <video class="reel__video" src="vid/jan05.mp4" poster="vid/jan05-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Chocolate Espresso Martini video"></video>
+  <figcaption><span class="reel__title">Chocolate Espresso Martini</span><span class="reel__flavor"><span class="dot"></span>Espresso</span><a class="reel__cta" href="#espresso-5">Recipe on page 13</a></figcaption>
+</figure><figure class="reel" style="--flavor:#4A2C20">
+  <video class="reel__video" src="vid/jul08.mp4" poster="vid/jul08-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="J.F. Haden’s Fluffy Espresso video"></video>
+  <figcaption><span class="reel__title">J.F. Haden’s Fluffy Espresso</span><span class="reel__flavor"><span class="dot"></span>Espresso</span><a class="reel__cta" href="#espresso-6">Recipe on page 14</a></figcaption>
+</figure><figure class="reel" style="--flavor:#EE8A2A">
+  <video class="reel__video" src="vid/jul06.mp4" poster="vid/jul06-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Mango Silk Margarita video"></video>
+  <figcaption><span class="reel__title">Mango Silk Margarita</span><span class="reel__flavor"><span class="dot"></span>Mango</span><a class="reel__cta" href="#mango-6">Recipe on page 21</a></figcaption>
+</figure><figure class="reel" style="--flavor:#EE8A2A">
+  <video class="reel__video" src="vid/jun02.mp4" poster="vid/jun02-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Mango Caipirinha video"></video>
+  <figcaption><span class="reel__title">Mango Caipirinha</span><span class="reel__flavor"><span class="dot"></span>Mango</span><a class="reel__cta" href="#mango-7">Recipe on page 22</a></figcaption>
+</figure><figure class="reel" style="--flavor:#D9819B">
+  <video class="reel__video" src="vid/jun07.mp4" poster="vid/jun07-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Lychee Sunset video"></video>
+  <figcaption><span class="reel__title">Lychee Sunset</span><span class="reel__flavor"><span class="dot"></span>Lychee</span><a class="reel__cta" href="#lychee-4">Recipe on page 27</a></figcaption>
+</figure><figure class="reel" style="--flavor:#D9819B">
+  <video class="reel__video" src="vid/jun03.mp4" poster="vid/jun03-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Lychee Sangria video"></video>
+  <figcaption><span class="reel__title">Lychee Sangria</span><span class="reel__flavor"><span class="dot"></span>Lychee</span><a class="reel__cta" href="#lychee-5">Recipe on page 28</a></figcaption>
+</figure><figure class="reel" style="--flavor:#D9819B">
+  <video class="reel__video" src="vid/jun06.mp4" poster="vid/jun06-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Lychee Garden Spritz video"></video>
+  <figcaption><span class="reel__title">Lychee Garden Spritz</span><span class="reel__flavor"><span class="dot"></span>Lychee</span><a class="reel__cta" href="#lychee-6">Recipe on page 29</a></figcaption>
+</figure><figure class="reel" style="--flavor:#D9819B">
+  <video class="reel__video" src="vid/jan07.mp4" poster="vid/jan07-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Peachy Lychee video"></video>
+  <figcaption><span class="reel__title">Peachy Lychee</span><span class="reel__flavor"><span class="dot"></span>Lychee</span><a class="reel__cta" href="#lychee-7">Recipe on page 30</a></figcaption>
+</figure></div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">04</span></div>
+</section>
+<section class="page inner watch watch--more" id="watch-2" aria-label="Watch and Pour">
+  <div class="runhead"><span class="runhead__left">Watch &amp; Pour</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <p class="eyebrow">Watch &amp; Pour, continued</p>
+  <div class="reel__grid"><figure class="reel" style="--flavor:#D9819B">
+  <video class="reel__video" src="vid/jul03.mp4" poster="vid/jul03-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Lychee Peach Brûlée video"></video>
+  <figcaption><span class="reel__title">Lychee Peach Brûlée</span><span class="reel__flavor"><span class="dot"></span>Lychee</span><a class="reel__cta" href="#lychee-8">Recipe on page 31</a></figcaption>
+</figure><figure class="reel" style="--flavor:#E9A92B">
+  <video class="reel__video" src="vid/jun01.mp4" poster="vid/jun01-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Citrus Paloma video"></video>
+  <figcaption><span class="reel__title">Citrus Paloma</span><span class="reel__flavor"><span class="dot"></span>Citrus</span><a class="reel__cta" href="#citrus-6">Recipe on page 43</a></figcaption>
+</figure><figure class="reel" style="--flavor:#E58E4E">
+  <video class="reel__video" src="vid/jun04.mp4" poster="vid/jun04-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Orange Gold Sour video"></video>
+  <figcaption><span class="reel__title">Orange Gold Sour</span><span class="reel__flavor"><span class="dot"></span>Orange</span><a class="reel__cta" href="#orange-4">Recipe on page 48</a></figcaption>
+</figure><figure class="reel" style="--flavor:#E58E4E">
+  <video class="reel__video" src="vid/jan06.mp4" poster="vid/jan06-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Chocolate Orange Manhattan video"></video>
+  <figcaption><span class="reel__title">Chocolate Orange Manhattan</span><span class="reel__flavor"><span class="dot"></span>Orange</span><a class="reel__cta" href="#orange-5">Recipe on page 49</a></figcaption>
+</figure><figure class="reel" style="--flavor:#E58E4E">
+  <video class="reel__video" src="vid/jul01.mp4" poster="vid/jul01-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Fernet Orange Fizz video"></video>
+  <figcaption><span class="reel__title">Fernet Orange Fizz</span><span class="reel__flavor"><span class="dot"></span>Orange</span><a class="reel__cta" href="#orange-6">Recipe on page 50</a></figcaption>
+</figure><figure class="reel" style="--flavor:#E58E4E">
+  <video class="reel__video" src="vid/jun05.mp4" poster="vid/jun05-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="French 75, Reimagined video"></video>
+  <figcaption><span class="reel__title">French 75, Reimagined</span><span class="reel__flavor"><span class="dot"></span>Orange</span><a class="reel__cta" href="#orange-7">Recipe on page 51</a></figcaption>
+</figure><figure class="reel" style="--flavor:#E58E4E">
+  <video class="reel__video" src="vid/jun08.mp4" poster="vid/jun08-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Golden Citrus Spritz video"></video>
+  <figcaption><span class="reel__title">Golden Citrus Spritz</span><span class="reel__flavor"><span class="dot"></span>Orange</span><a class="reel__cta" href="#orange-8">Recipe on page 52</a></figcaption>
+</figure></div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">05</span></div>
+</section>
+<section class="page inner lineup" id="lineup" aria-label="Meet the Lineup">
+  <div class="runhead"><span class="runhead__left">Meet the Lineup</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <p class="eyebrow">Meet the Lineup</p>
+  <h2>Six Flavors. One Cocktail Bar.</h2>
+  <p class="lede">Real Florida citrus and oranges, key lime, mango, lychee and espresso. Each bottle is a shortcut to a cocktail-bar drink.</p>
+  <div class="flav__grid"><article class="flav" style="--flavor:#4A2C20">
+  <div class="flav__visual"><img src="img/bottle-espresso.webp" alt="J.F. Haden’s Espresso bottle" width="207" height="700"></div>
+  <div class="flav__body"><span class="pill">100% Real Espresso</span><h3>Espresso</h3>
+  <p class="flav__meta">Liqueur · 20% ABV · 750 mL</p><p>Great in martinis, desserts, coffee or on the rocks.</p></div></article><article class="flav" style="--flavor:#EE8A2A">
+  <div class="flav__visual"><img src="img/bottle-mango.webp" alt="J.F. Haden’s Mango bottle" width="207" height="700"></div>
+  <div class="flav__body"><span class="pill">100% Real Mango</span><h3>Mango</h3>
+  <p class="flav__meta">Liqueur · 20% ABV · 750 mL</p><p>Great in margaritas, daiquiris, spritzers or on the rocks.</p></div></article><article class="flav" style="--flavor:#D9819B">
+  <div class="flav__visual"><img src="img/bottle-lychee.webp" alt="J.F. Haden’s Lychee bottle" width="207" height="700"></div>
+  <div class="flav__body"><span class="pill">100% Real Lychee</span><h3>Lychee</h3>
+  <p class="flav__meta">Liqueur · 20% ABV · 750 mL</p><p>Great in martinis, spritzes, daiquiris or on the rocks.</p></div></article><article class="flav" style="--flavor:#7DB63A">
+  <div class="flav__visual"><img src="img/bottle-key-lime.webp" alt="J.F. Haden’s Key Lime Pie bottle" width="207" height="700"></div>
+  <div class="flav__body"><span class="pill">100% Real Key Lime</span><h3>Key Lime Pie</h3>
+  <p class="flav__meta">Plant-based creme liqueur · 20% ABV · 750 mL</p><p>Great in martinis, over ice and frozen cocktails.</p></div></article><article class="flav" style="--flavor:#E9A92B">
+  <div class="flav__visual"><img src="img/bottle-citrus.webp" alt="J.F. Haden’s Citrus bottle" width="207" height="700"></div>
+  <div class="flav__body"><span class="pill">100% Florida Citrus</span><h3>Citrus</h3>
+  <p class="flav__meta">Liqueur · 20% ABV · 750 mL</p><p>Great in margaritas, daiquiris, spritzers or on the rocks.</p></div></article><article class="flav" style="--flavor:#E58E4E">
+  <div class="flav__visual"><img src="img/bottle-orange.webp" alt="J.F. Haden’s Orange bottle" width="207" height="700"></div>
+  <div class="flav__body"><span class="pill">100% Florida Oranges</span><h3>Orange</h3>
+  <p class="flav__meta">Liqueur · 40% ABV · 750 mL</p><p>Great in cosmopolitans, margaritas, spritzers or on the rocks.</p></div></article></div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">06</span></div>
+</section>
+<section class="page inner basics" id="basics" aria-label="Bar Basics">
+  <div class="runhead"><span class="runhead__left">Bar Basics</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <p class="eyebrow">Before You Shake</p>
+  <h2>Bar Basics</h2>
+  <div class="basics__grid">
+    <div class="basics__col">
+      <h3 class="label">How each drink is made</h3>
+      <dl class="gloss">
+        <div><dt><span class="chip">Shake</span></dt><dd>Shake hard with ice for 10–20 seconds to chill, dilute and add froth.</dd></div>
+        <div><dt><span class="chip">Build</span></dt><dd>Pour straight into the glass over ice, then stir gently.</dd></div>
+        <div><dt><span class="chip">Muddle &amp; shake</span></dt><dd>Press mint gently to release its oils, then shake.</dd></div>
+        <div><dt><span class="chip">Blend</span></dt><dd>Blend with ice on high until smooth.</dd></div>
+        <div><dt><span class="chip">Pour</span></dt><dd>Pour over the top just before serving.</dd></div>
+      </dl>
+      <h3 class="label">How it’s served</h3>
+      <dl class="gloss">
+        <div><dt><span class="chip chip--blush">Up</span></dt><dd>Strained into a chilled martini or coupe glass, no ice.</dd></div>
+        <div><dt><span class="chip chip--blush">On the rocks</span></dt><dd>Over fresh ice in a rocks glass.</dd></div>
+        <div><dt><span class="chip chip--blush">Tall, on ice</span></dt><dd>Over ice in a tall glass, often topped with soda.</dd></div>
+        <div><dt><span class="chip chip--blush">Frozen</span></dt><dd>Blended and poured thick.</dd></div>
+      </dl>
+    </div>
+    <div class="basics__col">
+      <h3 class="label">Measures</h3>
+      <table class="conv"><thead><tr><th scope="col">Ounces</th><th scope="col">Milliliters</th></tr></thead><tbody><tr><td>¼ oz</td><td>7.5 ml</td></tr><tr><td>½ oz</td><td>15 ml</td></tr><tr><td>¾ oz</td><td>22.5 ml</td></tr><tr><td>1 oz</td><td>30 ml</td></tr><tr><td>1½ oz</td><td>45 ml</td></tr><tr><td>2 oz</td><td>60 ml</td></tr><tr><td>3 oz</td><td>90 ml</td></tr><tr><td>4 oz</td><td>120 ml</td></tr></tbody></table>
+      <p class="small">Based on the bar standard of 1 oz = 30 ml.</p>
+      <div class="howto">
+        <h3 class="label">Simple syrup</h3>
+        <p>Stir equal parts sugar and hot water until the sugar dissolves. Let it cool, then keep it in the fridge for up to a month.</p>
+      </div>
+      <div class="howto">
+        <h3 class="label">Rim a glass</h3>
+        <p>Run a lime or lemon wedge around the rim, then dip it in salt, sugar, Tajín or crushed graham crackers.</p>
+      </div>
+      <div class="howto">
+        <h3 class="label">Tools</h3>
+        <p>Shaker, jigger, strainer, muddler and bar spoon. A blender covers the frozen drinks.</p>
+      </div>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">07</span></div>
+</section>
+<section class="page chapter" id="espresso" aria-label="Espresso chapter" style="--flavor:#4A2C20">
+  <div class="chapter__band"></div>
+  <div class="chapter__body">
+    <p class="eyebrow eyebrow--flavor">100% Real Espresso</p>
+    <p class="chapter__jf">J.F. Haden’s</p>
+    <h2 class="chapter__title">Espresso</h2>
+    <p class="chapter__meta">Liqueur · 20% ABV · 40 Proof · 750 mL</p>
+    <p class="chapter__notes">Bold, coffee-forward and smooth, with notes of espresso, dark chocolate and caramel.</p>
+    <p class="chapter__great">Great in martinis, desserts, coffee or on the rocks.</p>
+    <h3 class="label">In this chapter</h3>
+    <ul class="chapter__list"><li><a href="#espresso-1"><span>Iced Coffee</span><span class="toc__pg">09</span></a></li><li><a href="#espresso-2"><span>Affogato</span><span class="toc__pg">10</span></a></li><li><a href="#espresso-3"><span>Espresso Tonic</span><span class="toc__pg">11</span></a></li><li><a href="#espresso-4"><span>Espresso Martini</span><span class="toc__pg">12</span></a></li><li><a href="#espresso-5"><span>Chocolate Espresso Martini</span><span class="toc__pg">13</span></a></li><li><a href="#espresso-6"><span>J.F. Haden’s Fluffy Espresso</span><span class="toc__pg">14</span></a></li></ul>
+  </div>
+  <div class="chapter__stage"><div class="chapter__sun"></div><img src="img/bottle-espresso.webp" alt="J.F. Haden’s Espresso bottle" width="207" height="700"></div>
+  <div class="pagefoot pagefoot--chapter"><span>6 recipes</span><span class="folio">08</span></div>
+</section>
+<section class="page inner recipe" id="espresso-1" aria-label="Iced Coffee" style="--flavor:#4A2C20">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#4A2C20"></span>Espresso</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/iced-coffee.jpg" alt="Iced Coffee cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Espresso</p>
+      <h2 class="recipe__title">Iced Coffee</h2>
+      <p class="recipe__desc">Bold espresso meets cold brew. The liqueur adds depth and a touch of sweetness, so this is a pick-me-up with a twist.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">Tall, on ice</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Espresso Liqueur</span></span></li><li><span class="amt">1 shot</span><span class="item">Fresh-brewed espresso, cooled</span></li><li><span class="amt">4 oz</span><span class="item">Cold brew (or chilled brewed coffee)</span></li><li><span class="amt">1–2 tsp</span><span class="item">Simple syrup (optional)</span></li><li><span class="amt amt--none"></span><span class="item">Milk or cream (optional)</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Coffee beans or chocolate shavings</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Brew a shot of espresso and let it cool.</li><li>Fill a tall glass with ice.</li><li>Pour in the cooled espresso and J.F. Haden’s Espresso Liqueur.</li><li>Add the cold brew and stir. Sweeten with simple syrup to taste.</li><li>Add a splash of milk or cream if you like it creamy, then garnish.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Adjust the syrup and milk to make it as sweet or as creamy as you like.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">09</span></div>
+</section>
+<section class="page inner recipe" id="espresso-2" aria-label="Affogato" style="--flavor:#4A2C20">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#4A2C20"></span>Espresso</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/affogato.jpg" alt="Affogato cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Espresso</p>
+      <h2 class="recipe__title">Affogato</h2>
+      <p class="recipe__desc">The Italian dessert of hot espresso over vanilla ice cream, made richer with a pour of espresso liqueur.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Pour</span><span class="chip chip--blush">Dessert</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">1 scoop</span><span class="item">Vanilla ice cream or gelato</span></li><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Espresso Liqueur</span></span></li><li><span class="amt">1 shot</span><span class="item">Hot brewed espresso (1 oz)</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Dark chocolate shavings, crushed biscotti or chopped nuts</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Place a scoop of ice cream in a small glass or dessert bowl.</li><li>Pour J.F. Haden’s Espresso Liqueur over the ice cream.</li><li>Brew a shot of hot espresso and pour it over the top.</li><li>Garnish with chocolate shavings, crushed biscotti or chopped nuts.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Serve it right away, while the espresso is hot and the ice cream starts to melt.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">10</span></div>
+</section>
+<section class="page inner recipe" id="espresso-3" aria-label="Espresso Tonic" style="--flavor:#4A2C20">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#4A2C20"></span>Espresso</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/espresso-tonic.jpg" alt="Espresso Tonic cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Espresso</p>
+      <h2 class="recipe__title">Espresso Tonic</h2>
+      <p class="recipe__desc">A twist on the gin and tonic: bold, slightly bitter and refreshing.</p>
+      <div class="recipe__chips"><span class="chip chip--count">2 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">On the rocks</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Espresso Liqueur</span></span></li><li><span class="amt">4 oz</span><span class="item">Tonic water</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange or lemon twist</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Fill a glass with ice.</li><li>Pour in J.F. Haden’s Espresso Liqueur.</li><li>Top with tonic water and stir gently.</li><li>Garnish with an orange or lemon twist.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">11</span></div>
+</section>
+<section class="page inner recipe" id="espresso-4" aria-label="Espresso Martini" style="--flavor:#4A2C20">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#4A2C20"></span>Espresso</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/espresso-martini.jpg" alt="Espresso Martini cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Espresso</p>
+      <h2 class="recipe__title">Espresso Martini</h2>
+      <p class="recipe__desc">The classic coffee cocktail, made for after dinner or any occasion that calls for a little lift.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Espresso Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">1 oz</span><span class="item">Fresh-brewed espresso, cooled</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Coffee beans</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add J.F. Haden’s Espresso Liqueur, vodka and espresso to a shaker with ice.</li><li>Shake hard until chilled and frothy.</li><li>Strain into a chilled martini glass.</li><li>Garnish with a few coffee beans.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Reverse dry shake for a thick, creamy foam: shake with ice, strain the ice out, then shake again without ice before pouring.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">12</span></div>
+</section>
+<section class="page inner recipe" id="espresso-5" aria-label="Chocolate Espresso Martini" style="--flavor:#4A2C20">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#4A2C20"></span>Espresso</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jan05.mp4" poster="img/chocolate-espresso-martini.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Chocolate Espresso Martini video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Espresso</p>
+      <h2 class="recipe__title">Chocolate Espresso Martini</h2>
+      <p class="recipe__desc">The espresso martini goes dessert: chocolate syrup shaken right in, served in a chocolate-rimmed glass.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Espresso Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">½ oz</span><span class="item">Chocolate syrup</span></li><li><span class="amt">¼ oz</span><span class="item">Simple syrup</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li><li><span class="amt amt--none"></span><span class="item">Chocolate syrup and chocolate sprinkles, for the rim</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Chocolate sprinkle rim and a chocolate hazelnut truffle on a pick</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Dip the rim of a martini glass in chocolate syrup, then in chocolate sprinkles.</li><li>Add the espresso liqueur, vodka, chocolate syrup and simple syrup to a shaker.</li><li>Fill with ice and shake hard.</li><li>Strain into the rimmed glass and garnish with a chocolate truffle on a pick.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Reverse dry shake for extra foam: shake with ice, strain the ice out, then shake again without ice.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">13</span></div>
+</section>
+<section class="page inner recipe" id="espresso-6" aria-label="J.F. Haden’s Fluffy Espresso" style="--flavor:#4A2C20">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#4A2C20"></span>Espresso</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jul08.mp4" poster="img/j-f-hadens-fluffy-espresso.jpg" muted loop playsinline autoplay preload="metadata" aria-label="J.F. Haden’s Fluffy Espresso video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Espresso</p>
+      <h2 class="recipe__title">J.F. Haden’s Fluffy Espresso</h2>
+      <p class="recipe__desc">Two layers in one coupe: a shaken espresso martini poured through a cloud of frothed espresso cream.</p>
+      <div class="recipe__chips"><span class="chip chip--count">7 ingredients</span><span class="chip">Shake &amp; froth</span><span class="chip chip--blush">Up</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Espresso Liqueur</span></span></li><li><span class="amt">1 shot</span><span class="item">Fresh espresso</span></li><li><span class="amt">1 shot</span><span class="item">Fresh espresso (for the foam)</span></li><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Espresso Liqueur (for the foam)</span></span></li><li><span class="amt">2–3 dashes</span><span class="item">Orange bitters</span></li><li><span class="amt">1 oz</span><span class="item">Heavy cream</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Cocoa dusted over half the foam and three coffee beans</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Shake the vodka, 1½ oz espresso liqueur and one shot of espresso with ice.</li><li>In a separate glass, froth the second shot of espresso, 1 oz espresso liqueur, the orange bitters and the heavy cream with a handheld frother.</li><li>Pour the foam into a coupe, then strain the shaken drink in underneath it.</li><li>Dust cocoa over half the top and finish with three coffee beans.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Hold a card over half the glass while you dust for a clean half-and-half line.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">14</span></div>
+</section>
+<section class="page chapter" id="mango" aria-label="Mango chapter" style="--flavor:#EE8A2A">
+  <div class="chapter__band"></div>
+  <div class="chapter__body">
+    <p class="eyebrow eyebrow--flavor">100% Real Mango</p>
+    <p class="chapter__jf">J.F. Haden’s</p>
+    <h2 class="chapter__title">Mango</h2>
+    <p class="chapter__meta">Liqueur · 20% ABV · 40 Proof · 750 mL</p>
+    <p class="chapter__notes">Bright and tropical, with a smooth, fruit-forward finish and notes of ripe mango.</p>
+    <p class="chapter__great">Great in margaritas, daiquiris, spritzers or on the rocks.</p>
+    <h3 class="label">In this chapter</h3>
+    <ul class="chapter__list"><li><a href="#mango-1"><span>Tropical Sunset</span><span class="toc__pg">16</span></a></li><li><a href="#mango-2"><span>Spicy Mango Margarita</span><span class="toc__pg">17</span></a></li><li><a href="#mango-3"><span>Golden Hour Martini</span><span class="toc__pg">18</span></a></li><li><a href="#mango-4"><span>Mango Spritz</span><span class="toc__pg">19</span></a></li><li><a href="#mango-5"><span>Mango Mojito</span><span class="toc__pg">20</span></a></li><li><a href="#mango-6"><span>Mango Silk Margarita</span><span class="toc__pg">21</span></a></li><li><a href="#mango-7"><span>Mango Caipirinha</span><span class="toc__pg">22</span></a></li></ul>
+  </div>
+  <div class="chapter__stage"><div class="chapter__sun"></div><img src="img/bottle-mango.webp" alt="J.F. Haden’s Mango bottle" width="207" height="700"></div>
+  <div class="pagefoot pagefoot--chapter"><span>7 recipes</span><span class="folio">15</span></div>
+</section>
+<section class="page inner recipe" id="mango-1" aria-label="Tropical Sunset" style="--flavor:#EE8A2A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#EE8A2A"></span>Mango</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/tropical-sunset.jpg" alt="Tropical Sunset cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Mango &amp; Citrus</p>
+      <h2 class="recipe__title">Tropical Sunset</h2>
+      <p class="recipe__desc">Sweet mango and tangy blood orange, with J.F. Haden’s Mango and Citrus liqueurs in one glass.</p>
+      <div class="recipe__chips"><span class="chip chip--count">6 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Tall, on ice</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Mango Liqueur</span></span></li><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Citrus Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Fresh blood orange juice</span></li><li><span class="amt">1 oz</span><span class="item">Mango juice or purée</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt">1 oz</span><span class="item">Soda water</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Blood orange slice and a mint sprig</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Fill a shaker with ice.</li><li>Add both liqueurs, the blood orange juice, mango juice and lime juice.</li><li>Shake until well chilled.</li><li>Strain into a tall glass over fresh ice and top with soda water.</li><li>Garnish with a blood orange slice and a sprig of mint.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">16</span></div>
+</section>
+<section class="page inner recipe" id="mango-2" aria-label="Spicy Mango Margarita" style="--flavor:#EE8A2A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#EE8A2A"></span>Mango</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/spicy-mango-margarita.jpg" alt="Spicy Mango Margarita cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Mango</p>
+      <h2 class="recipe__title">Spicy Mango Margarita</h2>
+      <p class="recipe__desc">Sweet and spicy, with a chili-salt rim that packs a punch.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">On the rocks</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">2 oz</span><span class="item">Tequila (reposado recommended)</span></li><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Mango Liqueur</span></span></li><li><span class="amt">¾ oz</span><span class="item">Lime juice</span></li><li><span class="amt">½ oz</span><span class="item">Agave syrup</span></li><li><span class="amt amt--none"></span><span class="item">Tajín or chili salt, for the rim</span></li><li><span class="amt amt--none"></span><span class="item">Jalapeño slices (optional)</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Jalapeño or mango slice</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Rim your glass with Tajín or chili salt.</li><li>Shake the tequila, mango liqueur, lime juice and agave with ice.</li><li>Strain into the rimmed glass over ice.</li><li>Garnish with a jalapeño or mango slice.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Want more heat? Add a jalapeño slice to the shaker.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">17</span></div>
+</section>
+<section class="page inner recipe" id="mango-3" aria-label="Golden Hour Martini" style="--flavor:#EE8A2A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#EE8A2A"></span>Mango</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/golden-hour-martini.jpg" alt="Golden Hour Martini cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Mango</p>
+      <h2 class="recipe__title">Golden Hour Martini</h2>
+      <p class="recipe__desc">A vibrant, silky martini made for sunset views.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Mango Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">½ oz</span><span class="item">Triple sec</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lemon juice</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange twist or mango slice</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Shake all ingredients with ice until chilled.</li><li>Strain into a chilled martini glass.</li><li>Garnish with an orange twist or a slice of mango.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Use J.F. Haden’s Orange Liqueur in place of the triple sec.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">18</span></div>
+</section>
+<section class="page inner recipe" id="mango-4" aria-label="Mango Spritz" style="--flavor:#EE8A2A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#EE8A2A"></span>Mango</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/mango-spritz.jpg" alt="Mango Spritz cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Mango</p>
+      <h2 class="recipe__title">Mango Spritz</h2>
+      <p class="recipe__desc">Bubbly, fruity and refreshing. Mango liqueur and sparkling wine bring sunshine to brunch or a slow evening.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">Topped with bubbles</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Mango Liqueur</span></span></li><li><span class="amt">3 oz</span><span class="item">Prosecco or any sparkling wine</span></li><li><span class="amt">1 oz</span><span class="item">Soda water</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange or lime slice</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Fill a wine glass with ice.</li><li>Pour J.F. Haden’s Mango Liqueur over the ice.</li><li>Top with Prosecco and a splash of soda water.</li><li>Stir gently and garnish with a slice of lime or orange.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Scale it up in a pitcher for a group, or add a chili-salt rim for a kick.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">19</span></div>
+</section>
+<section class="page inner recipe" id="mango-5" aria-label="Mango Mojito" style="--flavor:#EE8A2A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#EE8A2A"></span>Mango</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/mango-mojito.jpg" alt="Mango Mojito cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Mango</p>
+      <h2 class="recipe__title">Mango Mojito</h2>
+      <p class="recipe__desc">The classic mojito with the sweet, smooth taste of mango.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Muddle &amp; shake</span><span class="chip chip--blush">Tall, on ice</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Mango Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">White rum</span></li><li><span class="amt">1 oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt">6–8</span><span class="item">Mint leaves</span></li><li><span class="amt amt--none"></span><span class="item">Club soda, to top</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Mint sprig and lime</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Muddle the mint leaves with the lime juice.</li><li>Add the rum, mango liqueur and ice, and shake well.</li><li>Strain into a glass over fresh ice.</li><li>Top with club soda and garnish with mint and lime.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">20</span></div>
+</section>
+<section class="page inner recipe" id="mango-6" aria-label="Mango Silk Margarita" style="--flavor:#EE8A2A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#EE8A2A"></span>Mango</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jul06.mp4" poster="img/mango-silk-margarita.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Mango Silk Margarita video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Mango</p>
+      <h2 class="recipe__title">Mango Silk Margarita</h2>
+      <p class="recipe__desc">Cream of coconut turns a mango margarita silky and smooth. Four ingredients, big tropical flavor.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Rocks glass</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Mango Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Tequila blanco</span></li><li><span class="amt">¾ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt">¾ oz</span><span class="item">Cream of coconut</span></li><li><span class="amt amt--none"></span><span class="item">Salt or sugar, for the rim</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime wheel and a small mint sprig</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Rim a rocks glass with salt or sugar.</li><li>Add the mango liqueur, tequila, lime juice and cream of coconut to a shaker.</li><li>Fill with ice and shake hard until frothy.</li><li>Strain into the rimmed glass. Garnish with a lime wheel and a mint sprig.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Shake hard. The cream of coconut is what gives it the silky texture.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">21</span></div>
+</section>
+<section class="page inner recipe" id="mango-7" aria-label="Mango Caipirinha" style="--flavor:#EE8A2A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#EE8A2A"></span>Mango</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jun02.mp4" poster="img/mango-caipirinha.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Mango Caipirinha video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Mango</p>
+      <h2 class="recipe__title">Mango Caipirinha</h2>
+      <p class="recipe__desc">Brazil, reimagined: the classic cachaça caipirinha with ripe mango liqueur.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Muddle</span><span class="chip chip--blush">On crushed ice</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">1 tsp</span><span class="item">Cane sugar</span></li><li><span class="amt amt--none"></span><span class="item">Lime wedges</span></li><li><span class="amt">2 oz</span><span class="item">Cachaça</span></li><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Mango Liqueur</span></span></li><li><span class="amt amt--none"></span><span class="item">Crushed ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime wheel</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Muddle the lime wedges with the cane sugar in a rocks glass.</li><li>Add the cachaça and mango liqueur.</li><li>Fill with crushed ice and stir.</li><li>Top with more crushed ice and garnish with a lime wheel.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">22</span></div>
+</section>
+<section class="page chapter" id="lychee" aria-label="Lychee chapter" style="--flavor:#D9819B">
+  <div class="chapter__band"></div>
+  <div class="chapter__body">
+    <p class="eyebrow eyebrow--flavor">100% Real Lychee</p>
+    <p class="chapter__jf">J.F. Haden’s</p>
+    <h2 class="chapter__title">Lychee</h2>
+    <p class="chapter__meta">Liqueur · 20% ABV · 40 Proof · 750 mL</p>
+    <p class="chapter__notes">Bright and fruit-forward, lightly sweet, with delicate floral notes.</p>
+    <p class="chapter__great">Great in martinis, spritzes, daiquiris or on the rocks.</p>
+    <h3 class="label">In this chapter</h3>
+    <ul class="chapter__list"><li><a href="#lychee-1"><span>Pink Lotus</span><span class="toc__pg">24</span></a></li><li><a href="#lychee-2"><span>Lychee Ruby Slipper</span><span class="toc__pg">25</span></a></li><li><a href="#lychee-3"><span>Lychee Martini</span><span class="toc__pg">26</span></a></li><li><a href="#lychee-4"><span>Lychee Sunset</span><span class="toc__pg">27</span></a></li><li><a href="#lychee-5"><span>Lychee Sangria</span><span class="toc__pg">28</span></a></li><li><a href="#lychee-6"><span>Lychee Garden Spritz</span><span class="toc__pg">29</span></a></li><li><a href="#lychee-7"><span>Peachy Lychee</span><span class="toc__pg">30</span></a></li><li><a href="#lychee-8"><span>Lychee Peach Brûlée</span><span class="toc__pg">31</span></a></li></ul>
+  </div>
+  <div class="chapter__stage"><div class="chapter__sun"></div><img src="img/bottle-lychee.webp" alt="J.F. Haden’s Lychee bottle" width="207" height="700"></div>
+  <div class="pagefoot pagefoot--chapter"><span>8 recipes</span><span class="folio">23</span></div>
+</section>
+<section class="page inner recipe" id="lychee-1" aria-label="Pink Lotus" style="--flavor:#D9819B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#D9819B"></span>Lychee</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/pink-lotus.jpg" alt="Pink Lotus cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Lychee</p>
+      <h2 class="recipe__title">Pink Lotus</h2>
+      <p class="recipe__desc">Exotic lychee with a splash of cranberry for color. Sweet, fruity and very pink.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Lychee Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka (or light rum)</span></li><li><span class="amt">1 oz</span><span class="item">Cranberry juice</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt">½ oz</span><span class="item">Simple syrup (optional)</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Fresh lychee or a lime wheel</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add the lychee liqueur, vodka, cranberry and lime juice to a shaker.</li><li>Add ice and shake hard for about 15 seconds.</li><li>Strain into a chilled martini or coupe glass. Add simple syrup to taste.</li><li>Garnish with a fresh lychee or a lime wheel.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Swap the vodka for light rum for a different base.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">24</span></div>
+</section>
+<section class="page inner recipe" id="lychee-2" aria-label="Lychee Ruby Slipper" style="--flavor:#D9819B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#D9819B"></span>Lychee</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/lychee-ruby-slipper.jpg" alt="Lychee Ruby Slipper cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Lychee</p>
+      <h2 class="recipe__title">Lychee Ruby Slipper</h2>
+      <p class="recipe__desc">Floral lychee meets tart fresh grapefruit in a bright, easy sipper.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">On the rocks</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Lychee Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Fresh grapefruit juice</span></li><li><span class="amt">½ oz</span><span class="item">Vodka (optional)</span></li><li><span class="amt">½ oz</span><span class="item">Simple syrup (optional)</span></li><li><span class="amt">¼ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Grapefruit slice or a mint sprig</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add all ingredients to a shaker.</li><li>Fill with ice and shake for 10–15 seconds.</li><li>Strain into a glass over fresh ice.</li><li>Garnish with a grapefruit slice or a sprig of mint.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Leave out the vodka for a lighter aperitif before dinner.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">25</span></div>
+</section>
+<section class="page inner recipe" id="lychee-3" aria-label="Lychee Martini" style="--flavor:#D9819B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#D9819B"></span>Lychee</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/lychee-martini.jpg" alt="Lychee Martini cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Lychee</p>
+      <h2 class="recipe__title">Lychee Martini</h2>
+      <p class="recipe__desc">A tropical escape in a glass: sweet, floral lychee with a crisp, clean finish.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Lychee Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt">½ oz</span><span class="item">Simple syrup (optional)</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Whole lychee or a lime twist</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add the lychee liqueur, vodka, lime juice and syrup to a shaker.</li><li>Add ice and shake for 10–15 seconds.</li><li>Strain into a chilled martini glass.</li><li>Garnish with a whole lychee or a twist of lime.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">26</span></div>
+</section>
+<section class="page inner recipe" id="lychee-4" aria-label="Lychee Sunset" style="--flavor:#D9819B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#D9819B"></span>Lychee</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jun07.mp4" poster="img/lychee-sunset.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Lychee Sunset video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Lychee</p>
+      <h2 class="recipe__title">Lychee Sunset</h2>
+      <p class="recipe__desc">Floral lychee over a grenadine sunset, topped with sparkling citrus soda.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">Tall, on ice</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Lychee Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt amt--none"></span><span class="item">Grenadine</span></li><li><span class="amt amt--none"></span><span class="item">Sparkling citrus soda, to top</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange half-wheel</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Fill a highball glass with ice.</li><li>Add the lychee liqueur, vodka and lime juice.</li><li>Pour in a little grenadine and let it sink.</li><li>Top with sparkling citrus soda, stir gently and garnish with an orange half-wheel.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">27</span></div>
+</section>
+<section class="page inner recipe" id="lychee-5" aria-label="Lychee Sangria" style="--flavor:#D9819B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#D9819B"></span>Lychee</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jun03.mp4" poster="img/lychee-sangria.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Lychee Sangria video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Lychee</p>
+      <h2 class="recipe__title">Lychee Sangria</h2>
+      <p class="recipe__desc">Inspired by Spain: fresh fruit, lychee and red wine in one big glass.</p>
+      <div class="recipe__chips"><span class="chip chip--count">6 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">Wine glass, on ice</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt amt--none"></span><span class="item">Diced apple, strawberries and orange</span></li><li><span class="amt amt--none"></span><span class="item">Lemon slice</span></li><li><span class="amt">½ oz</span><span class="item">Fresh orange juice</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lemon juice</span></li><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Lychee Liqueur</span></span></li><li><span class="amt amt--none"></span><span class="item">Red wine, to top</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Strawberry on the rim</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add the diced fruit and lemon slice to a large wine glass.</li><li>Add the orange juice, lemon juice, lychee liqueur and ice, and stir.</li><li>Top with red wine and stir again.</li><li>Garnish with a strawberry on the rim.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Scale it up in a pitcher for a party.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">28</span></div>
+</section>
+<section class="page inner recipe" id="lychee-6" aria-label="Lychee Garden Spritz" style="--flavor:#D9819B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#D9819B"></span>Lychee</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jun06.mp4" poster="img/lychee-garden-spritz.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Lychee Garden Spritz video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Lychee</p>
+      <h2 class="recipe__title">Lychee Garden Spritz</h2>
+      <p class="recipe__desc">A bubbly lychee spritz: lychee and Prosecco with a bright squeeze of lime and fresh mint.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">Topped with bubbles</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Lychee Liqueur</span></span></li><li><span class="amt">3 oz</span><span class="item">Prosecco</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt amt--none"></span><span class="item">Sparkling water, to top</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Mint leaves</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Pour the lychee liqueur into a coupe.</li><li>Add the Prosecco and lime juice.</li><li>Top with a splash of sparkling water.</li><li>Lay a few mint leaves on top.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">29</span></div>
+</section>
+<section class="page inner recipe" id="lychee-7" aria-label="Peachy Lychee" style="--flavor:#D9819B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#D9819B"></span>Lychee</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jan07.mp4" poster="img/peachy-lychee.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Peachy Lychee video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Lychee</p>
+      <h2 class="recipe__title">Peachy Lychee</h2>
+      <p class="recipe__desc">Lychee and vodka topped with peach energy drink. A party in a glass.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">Tall, on ice</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Lychee Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">¼ oz</span><span class="item">Simple syrup</span></li><li><span class="amt">Splash</span><span class="item">Cranberry juice</span></li><li><span class="amt amt--none"></span><span class="item">Red Bull Peach Edition, to top</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Two lychees on a pick</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Fill a highball glass with ice.</li><li>Add the lychee liqueur, vodka, simple syrup and a splash of cranberry.</li><li>Top with Red Bull Peach Edition and stir.</li><li>Garnish with two lychees on a pick.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">30</span></div>
+</section>
+<section class="page inner recipe" id="lychee-8" aria-label="Lychee Peach Brûlée" style="--flavor:#D9819B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#D9819B"></span>Lychee</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jul03.mp4" poster="img/lychee-peach-brulee.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Lychee Peach Brûlée video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Lychee</p>
+      <h2 class="recipe__title">Lychee Peach Brûlée</h2>
+      <p class="recipe__desc">Whiskey, softened by lychee: Twin P Whiskey and lychee under whipped speculoos cream, crowned with a torched peach.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">On the rocks</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">1½ oz</span><span class="item">Twin P Whiskey</span></li><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Lychee Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Lightly whipped speculoos cream</span></li><li><span class="amt amt--none"></span><span class="item">Peach slice and brown sugar, for the garnish</span></li><li><span class="amt amt--none"></span><span class="item">Large ice sphere</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Brûléed peach slice</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Sprinkle brown sugar on a peach slice and caramelize it with a kitchen torch.</li><li>Place a large ice sphere in a rocks glass.</li><li>Add the whiskey and lychee liqueur.</li><li>Pour the whipped speculoos cream on top and finish with the brûléed peach.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">31</span></div>
+</section>
+<section class="page chapter" id="key-lime" aria-label="Key Lime Pie chapter" style="--flavor:#7DB63A">
+  <div class="chapter__band"></div>
+  <div class="chapter__body">
+    <p class="eyebrow eyebrow--flavor">100% Real Key Lime</p>
+    <p class="chapter__jf">J.F. Haden’s</p>
+    <h2 class="chapter__title">Key Lime Pie</h2>
+    <p class="chapter__meta">Plant-based creme liqueur · 20% ABV · 40 Proof · 750 mL</p>
+    <p class="chapter__notes">Bright key lime with a smooth, creamy texture and the flavor of the classic pie.</p>
+    <p class="chapter__great">Great in martinis, over ice and frozen cocktails.</p>
+    <h3 class="label">In this chapter</h3>
+    <ul class="chapter__list"><li><a href="#key-lime-1"><span>Frozen Key Lime Pie Martini</span><span class="toc__pg">33</span></a></li><li><a href="#key-lime-2"><span>Key Lime Colada</span><span class="toc__pg">34</span></a></li><li><a href="#key-lime-3"><span>Key Lime Pie Margarita</span><span class="toc__pg">35</span></a></li><li><a href="#key-lime-4"><span>Key Lime Pie Shooters</span><span class="toc__pg">36</span></a></li></ul>
+  </div>
+  <div class="chapter__stage"><div class="chapter__sun"></div><img src="img/bottle-key-lime.webp" alt="J.F. Haden’s Key Lime Pie bottle" width="207" height="700"></div>
+  <div class="pagefoot pagefoot--chapter"><span>4 recipes</span><span class="folio">32</span></div>
+</section>
+<section class="page inner recipe" id="key-lime-1" aria-label="Frozen Key Lime Pie Martini" style="--flavor:#7DB63A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#7DB63A"></span>Key Lime Pie</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/frozen-key-lime-pie-martini.jpg" alt="Frozen Key Lime Pie Martini cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Key Lime Pie</p>
+      <h2 class="recipe__title">Frozen Key Lime Pie Martini</h2>
+      <p class="recipe__desc">Key lime pie, frozen, in three ingredients: key lime liqueur, vodka and cream of coconut, blended with ice into a graham-rimmed coupe.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Blend</span><span class="chip chip--blush">Frozen</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Key Lime Pie Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">1 oz</span><span class="item">Cream of coconut</span></li><li><span class="amt">1 cup</span><span class="item">Ice</span></li><li><span class="amt amt--none"></span><span class="item">Crushed graham crackers, for the rim</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime wheel</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Rim a coupe glass with lime juice and crushed graham crackers.</li><li>Add the liqueur, vodka, cream of coconut and ice to a blender.</li><li>Blend until thick and smooth, then pour into the rimmed coupe and add a lime wheel.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Too thin? Add a few more ice cubes and blend again.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">33</span></div>
+</section>
+<section class="page inner recipe" id="key-lime-2" aria-label="Key Lime Colada" style="--flavor:#7DB63A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#7DB63A"></span>Key Lime Pie</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/key-lime-colada.jpg" alt="Key Lime Colada cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Key Lime Pie</p>
+      <h2 class="recipe__title">Key Lime Colada</h2>
+      <p class="recipe__desc">A piña colada twist: creamy coconut and pineapple with tangy key lime.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Blend</span><span class="chip chip--blush">Frozen</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Key Lime Pie Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">White rum</span></li><li><span class="amt">2 oz</span><span class="item">Coconut cream</span></li><li><span class="amt">1 oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt">½ cup</span><span class="item">Pineapple juice</span></li><li><span class="amt">½ cup</span><span class="item">Ice</span></li><li><span class="amt amt--none"></span><span class="item">Shredded coconut or graham crumbs, for the rim (optional)</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime wedge</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Moisten the rim of your glass with lime juice and dip it in shredded coconut.</li><li>Add the liqueur, rum, coconut cream, lime juice, pineapple juice and ice to a blender.</li><li>Blend on high until smooth and creamy.</li><li>Pour into the prepared glass and garnish with a lime wedge.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">34</span></div>
+</section>
+<section class="page inner recipe" id="key-lime-3" aria-label="Key Lime Pie Margarita" style="--flavor:#7DB63A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#7DB63A"></span>Key Lime Pie</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/key-lime-pie-margarita.jpg" alt="Key Lime Pie Margarita cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Key Lime Pie</p>
+      <h2 class="recipe__title">Key Lime Pie Margarita</h2>
+      <p class="recipe__desc">Tangy lime and smooth cream, with fresh mint for an aromatic finish.</p>
+      <div class="recipe__chips"><span class="chip chip--count">6 ingredients</span><span class="chip">Muddle &amp; shake</span><span class="chip chip--blush">On the rocks</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Key Lime Pie Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Tequila</span></li><li><span class="amt">½ oz</span><span class="item">Triple sec or orange liqueur</span></li><li><span class="amt">¾ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt">1 oz</span><span class="item">Heavy cream or coconut cream</span></li><li><span class="amt">4–5</span><span class="item">Fresh mint leaves</span></li><li><span class="amt amt--none"></span><span class="item">Crushed graham crackers, for the rim (optional)</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime wedge and a mint sprig</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Rim your glass with a lime wedge and crushed graham crackers.</li><li>Gently muddle the mint in a shaker.</li><li>Add the liqueur, tequila, triple sec, lime juice and cream.</li><li>Fill with ice and shake for 15–20 seconds.</li><li>Strain into the prepared glass over ice. Garnish with lime and mint.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>Make it all J.F. Haden’s by using our Orange Liqueur as the orange liqueur.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">35</span></div>
+</section>
+<section class="page inner recipe" id="key-lime-4" aria-label="Key Lime Pie Shooters" style="--flavor:#7DB63A">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#7DB63A"></span>Key Lime Pie</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/key-lime-pie-shooters.jpg" alt="Key Lime Pie Shooters cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Key Lime Pie</p>
+      <h2 class="recipe__title">Key Lime Pie Shooters</h2>
+      <p class="recipe__desc">A bite of key lime pie in a shot glass: graham cracker rim, creamy key lime and a whipped cream top. Made for parties.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Shot glass</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Key Lime Pie Liqueur</span></span></li><li><span class="amt">½ oz</span><span class="item">Vanilla vodka</span></li><li><span class="amt">¼ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li><li><span class="amt amt--none"></span><span class="item">Crushed graham crackers, for the rim</span></li><li><span class="amt amt--none"></span><span class="item">Whipped cream, to top</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime zest</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Rim a shot glass with lime juice and crushed graham crackers.</li><li>Shake the liqueur, vanilla vodka and lime juice with ice.</li><li>Strain into the rimmed shot glass.</li><li>Top with whipped cream and a little lime zest.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>For a round of eight, shake 8 oz liqueur, 4 oz vanilla vodka and 2 oz lime juice in batches.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">36</span></div>
+</section>
+<section class="page chapter" id="citrus" aria-label="Citrus chapter" style="--flavor:#E9A92B">
+  <div class="chapter__band"></div>
+  <div class="chapter__body">
+    <p class="eyebrow eyebrow--flavor">100% Florida Citrus</p>
+    <p class="chapter__jf">J.F. Haden’s</p>
+    <h2 class="chapter__title">Citrus</h2>
+    <p class="chapter__meta">Liqueur · 20% ABV · 40 Proof · 750 mL</p>
+    <p class="chapter__notes">Bright and balanced, with notes of lemon, lime and orange.</p>
+    <p class="chapter__great">Great in margaritas, daiquiris, spritzers or on the rocks.</p>
+    <h3 class="label">In this chapter</h3>
+    <ul class="chapter__list"><li><a href="#citrus-1"><span>Citrus Sidecar</span><span class="toc__pg">38</span></a></li><li><a href="#citrus-2"><span>Lemon Drop Martini</span><span class="toc__pg">39</span></a></li><li><a href="#citrus-3"><span>Citrus Punch</span><span class="toc__pg">40</span></a></li><li><a href="#citrus-4"><span>Citrus Margarita</span><span class="toc__pg">41</span></a></li><li><a href="#citrus-5"><span>Citrus Cooler</span><span class="toc__pg">42</span></a></li><li><a href="#citrus-6"><span>Citrus Paloma</span><span class="toc__pg">43</span></a></li></ul>
+  </div>
+  <div class="chapter__stage"><div class="chapter__sun"></div><img src="img/bottle-citrus.webp" alt="J.F. Haden’s Citrus bottle" width="207" height="700"></div>
+  <div class="pagefoot pagefoot--chapter"><span>6 recipes</span><span class="folio">37</span></div>
+</section>
+<section class="page inner recipe" id="citrus-1" aria-label="Citrus Sidecar" style="--flavor:#E9A92B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E9A92B"></span>Citrus</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/citrus-sidecar.jpg" alt="Citrus Sidecar cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Citrus</p>
+      <h2 class="recipe__title">Citrus Sidecar</h2>
+      <p class="recipe__desc">The timeless Sidecar with a citrus twist: bright lemon, rich brandy and smooth citrus liqueur.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Citrus Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Brandy or cognac</span></li><li><span class="amt">¾ oz</span><span class="item">Fresh lemon juice</span></li><li><span class="amt">½ oz</span><span class="item">Simple syrup (optional)</span></li><li><span class="amt amt--none"></span><span class="item">Sugar, for the rim (optional)</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lemon twist</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>For a sugared rim, moisten the glass with a lemon wedge and dip it in sugar.</li><li>Add the liqueur, brandy, lemon juice and syrup to a shaker.</li><li>Add ice and shake until well chilled.</li><li>Strain into a chilled martini or coupe glass. Garnish with a lemon twist.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">38</span></div>
+</section>
+<section class="page inner recipe" id="citrus-2" aria-label="Lemon Drop Martini" style="--flavor:#E9A92B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E9A92B"></span>Citrus</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/lemon-drop-martini.jpg" alt="Lemon Drop Martini cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Citrus</p>
+      <h2 class="recipe__title">Lemon Drop Martini</h2>
+      <p class="recipe__desc">For lemon lovers. Citrus liqueur adds a smooth layer of flavor to this crisp, vibrant classic.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Citrus Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lemon juice</span></li><li><span class="amt">½ oz</span><span class="item">Simple syrup</span></li><li><span class="amt amt--none"></span><span class="item">Sugar, for the rim</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lemon twist or wedge</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Rim a martini glass with sugar.</li><li>Shake the liqueur, vodka, lemon juice and syrup with ice until chilled.</li><li>Strain into the prepared glass.</li><li>Garnish with a lemon twist or wedge.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">39</span></div>
+</section>
+<section class="page inner recipe" id="citrus-3" aria-label="Citrus Punch" style="--flavor:#E9A92B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E9A92B"></span>Citrus</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/citrus-punch.jpg" alt="Citrus Punch cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Citrus</p>
+      <h2 class="recipe__title">Citrus Punch</h2>
+      <p class="recipe__desc">A crowd-pleaser for parties: refreshing, tangy and full of citrus.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">On the rocks</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">3 oz</span><span class="item"><span class="hl">J.F. Haden’s Citrus Liqueur</span></span></li><li><span class="amt">2 oz</span><span class="item">Orange juice</span></li><li><span class="amt">2 oz</span><span class="item">Pineapple juice</span></li><li><span class="amt">1 oz</span><span class="item">Grenadine</span></li><li><span class="amt">1 oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange or pineapple slice</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add all ingredients to a shaker with ice.</li><li>Shake until well mixed and chilled.</li><li>Strain into a glass over ice.</li><li>Garnish with a slice of orange or pineapple.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>To serve a crowd, multiply each ingredient by the number of guests and stir it together in a punch bowl with ice.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">40</span></div>
+</section>
+<section class="page inner recipe" id="citrus-4" aria-label="Citrus Margarita" style="--flavor:#E9A92B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E9A92B"></span>Citrus</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/citrus-margarita.jpg" alt="Citrus Margarita cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Citrus</p>
+      <h2 class="recipe__title">Citrus Margarita</h2>
+      <p class="recipe__desc">A margarita with a zesty citrus kick, ready for any celebration.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">On the rocks</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1½ oz</span><span class="item"><span class="hl">J.F. Haden’s Citrus Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Tequila</span></li><li><span class="amt">¾ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt">½ oz</span><span class="item">Agave syrup</span></li><li><span class="amt amt--none"></span><span class="item">Salt, for the rim</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime wheel or zest</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Rim your glass with salt.</li><li>Shake the liqueur, tequila, lime juice and agave with ice.</li><li>Strain into the prepared glass over ice.</li><li>Garnish with a lime wheel or zest.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">41</span></div>
+</section>
+<section class="page inner recipe" id="citrus-5" aria-label="Citrus Cooler" style="--flavor:#E9A92B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E9A92B"></span>Citrus</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/citrus-cooler.jpg" alt="Citrus Cooler cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Citrus</p>
+      <h2 class="recipe__title">Citrus Cooler</h2>
+      <p class="recipe__desc">Light and refreshing, balancing bright citrus with a sparkling finish.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Tall, on ice</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Citrus Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">½ oz</span><span class="item">Lime juice</span></li><li><span class="amt">2 oz</span><span class="item">Sparkling water</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime wedge</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add ice, the liqueur, vodka and lime juice to a shaker.</li><li>Shake well and strain into a glass over fresh ice.</li><li>Top with sparkling water.</li><li>Garnish with a lime wedge.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">42</span></div>
+</section>
+<section class="page inner recipe" id="citrus-6" aria-label="Citrus Paloma" style="--flavor:#E9A92B">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E9A92B"></span>Citrus</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jun01.mp4" poster="img/citrus-paloma.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Citrus Paloma video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Citrus</p>
+      <h2 class="recipe__title">Citrus Paloma</h2>
+      <p class="recipe__desc">A Mexican classic, reimagined: tequila, grapefruit and citrus liqueur with a Tajín rim.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Stir</span><span class="chip chip--blush">On the rocks</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">2 oz</span><span class="item">Blanco tequila</span></li><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Citrus Liqueur</span></span></li><li><span class="amt">2 oz</span><span class="item">Fresh grapefruit juice</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lime juice</span></li><li><span class="amt amt--none"></span><span class="item">Sparkling water</span></li><li><span class="amt amt--none"></span><span class="item">Tajín, for the rim</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Grapefruit half-wheel and edible flowers</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Wet the rim of a rocks glass with a lime wedge and dip it in Tajín.</li><li>Add the tequila, citrus liqueur, grapefruit juice, lime juice and a splash of sparkling water to a mixing glass.</li><li>Add ice and stir.</li><li>Strain over fresh ice into the rimmed glass. Garnish with a grapefruit half-wheel and edible flowers.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">43</span></div>
+</section>
+<section class="page chapter" id="orange" aria-label="Orange chapter" style="--flavor:#E58E4E">
+  <div class="chapter__band"></div>
+  <div class="chapter__body">
+    <p class="eyebrow eyebrow--flavor">100% Florida Oranges</p>
+    <p class="chapter__jf">J.F. Haden’s</p>
+    <h2 class="chapter__title">Orange</h2>
+    <p class="chapter__meta">Liqueur · 40% ABV · 80 Proof · 750 mL</p>
+    <p class="chapter__notes">Bold and full-bodied, balancing sweet orange with bitter orange peel.</p>
+    <p class="chapter__great">Great in cosmopolitans, margaritas, spritzers or on the rocks.</p>
+    <h3 class="label">In this chapter</h3>
+    <ul class="chapter__list"><li><a href="#orange-1"><span>Cosmopolitan</span><span class="toc__pg">45</span></a></li><li><a href="#orange-2"><span>Orange Spritz</span><span class="toc__pg">46</span></a></li><li><a href="#orange-3"><span>Cinnamon Orange Martini</span><span class="toc__pg">47</span></a></li><li><a href="#orange-4"><span>Orange Gold Sour</span><span class="toc__pg">48</span></a></li><li><a href="#orange-5"><span>Chocolate Orange Manhattan</span><span class="toc__pg">49</span></a></li><li><a href="#orange-6"><span>Fernet Orange Fizz</span><span class="toc__pg">50</span></a></li><li><a href="#orange-7"><span>French 75, Reimagined</span><span class="toc__pg">51</span></a></li><li><a href="#orange-8"><span>Golden Citrus Spritz</span><span class="toc__pg">52</span></a></li></ul>
+  </div>
+  <div class="chapter__stage"><div class="chapter__sun"></div><img src="img/bottle-orange.webp" alt="J.F. Haden’s Orange bottle" width="207" height="700"></div>
+  <div class="pagefoot pagefoot--chapter"><span>8 recipes</span><span class="folio">44</span></div>
+</section>
+<section class="page inner recipe" id="orange-1" aria-label="Cosmopolitan" style="--flavor:#E58E4E">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E58E4E"></span>Orange</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/cosmopolitan.jpg" alt="Cosmopolitan cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Orange</p>
+      <h2 class="recipe__title">Cosmopolitan</h2>
+      <p class="recipe__desc">The timeless mix of vodka, cranberry and lime, finished with J.F. Haden’s Orange Liqueur.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">1½ oz</span><span class="item">Vodka</span></li><li><span class="amt">1 oz</span><span class="item">Cranberry juice</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lime juice</span></li><li class="brand"><span class="amt">½ oz</span><span class="item"><span class="hl">J.F. Haden’s Orange Liqueur</span></span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Lime twist or wedge</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add the vodka, cranberry juice, lime juice and orange liqueur to a shaker.</li><li>Fill with ice and shake for 10–15 seconds.</li><li>Strain into a chilled martini glass.</li><li>Garnish with a lime twist or a wedge on the rim.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">45</span></div>
+</section>
+<section class="page inner recipe" id="orange-2" aria-label="Orange Spritz" style="--flavor:#E58E4E">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E58E4E"></span>Orange</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/orange-spritz.jpg" alt="Orange Spritz cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Orange</p>
+      <h2 class="recipe__title">Orange Spritz</h2>
+      <p class="recipe__desc">Light, bubbly and bursting with fresh orange. An easy go-to for brunch or a sunny afternoon.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">Topped with bubbles</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Orange Liqueur</span></span></li><li><span class="amt">2 oz</span><span class="item">Prosecco or sparkling wine</span></li><li><span class="amt">1 oz</span><span class="item">Soda water</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange slice and a mint sprig</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Fill a wine glass with ice.</li><li>Add J.F. Haden’s Orange Liqueur.</li><li>Pour in the Prosecco and soda water and stir gently.</li><li>Garnish with an orange slice and a sprig of mint.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">46</span></div>
+</section>
+<section class="page inner recipe" id="orange-3" aria-label="Cinnamon Orange Martini" style="--flavor:#E58E4E">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E58E4E"></span>Orange</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <img class="recipe__photo" src="img/cinnamon-orange-martini.jpg" alt="Cinnamon Orange Martini cocktail" width="640" height="800">
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Orange</p>
+      <h2 class="recipe__title">Cinnamon Orange Martini</h2>
+      <p class="recipe__desc">Bright citrus and warming cinnamon, balanced for cozy nights and celebrations alike.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Up</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Orange Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">Vodka</span></li><li><span class="amt">½ oz</span><span class="item">Simple syrup (optional)</span></li><li><span class="amt">Pinch</span><span class="item">Ground cinnamon</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange twist or a cinnamon stick</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add the liqueur, vodka, syrup and cinnamon to a shaker.</li><li>Add ice and shake for 10–15 seconds.</li><li>Strain into a chilled martini glass.</li><li>Garnish with an orange twist or a cinnamon stick.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>A natural for fall and holiday gatherings.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">47</span></div>
+</section>
+<section class="page inner recipe" id="orange-4" aria-label="Orange Gold Sour" style="--flavor:#E58E4E">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E58E4E"></span>Orange</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jun04.mp4" poster="img/orange-gold-sour.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Orange Gold Sour video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Orange</p>
+      <h2 class="recipe__title">Orange Gold Sour</h2>
+      <p class="recipe__desc">A whiskey sour with a golden orange twist and a silky egg-white foam, made with Twin P Whiskey and J.F. Haden’s Orange.</p>
+      <div class="recipe__chips"><span class="chip chip--count">6 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">On the rocks</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Orange Liqueur</span></span></li><li><span class="amt">2 oz</span><span class="item">Twin P Whiskey</span></li><li><span class="amt">¾ oz</span><span class="item">Fresh lemon juice</span></li><li><span class="amt">½ oz</span><span class="item">Simple syrup</span></li><li><span class="amt">1</span><span class="item">Egg white</span></li><li><span class="amt amt--none"></span><span class="item">Ice, plus a large ice sphere to serve</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange peel</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add the orange liqueur, whiskey, lemon juice, simple syrup and egg white to a shaker.</li><li>Fill with ice and shake hard.</li><li>Strain over a large ice sphere in a rocks glass.</li><li>Garnish with an orange peel.</li></ol>
+      <aside class="tip"><p class="label">Bartender tip</p><p>For an even thicker foam, dry shake (no ice) first, then shake again with ice.</p></aside>
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">48</span></div>
+</section>
+<section class="page inner recipe" id="orange-5" aria-label="Chocolate Orange Manhattan" style="--flavor:#E58E4E">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E58E4E"></span>Orange</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jan06.mp4" poster="img/chocolate-orange-manhattan.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Chocolate Orange Manhattan video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Espresso &amp; Orange</p>
+      <h2 class="recipe__title">Chocolate Orange Manhattan</h2>
+      <p class="recipe__desc">A Manhattan with Twin P Whiskey, J.F. Haden’s Orange and Espresso, and chocolate bitters.</p>
+      <div class="recipe__chips"><span class="chip chip--count">5 ingredients</span><span class="chip">Stir</span><span class="chip chip--blush">Up</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">2 oz</span><span class="item">Twin P Whiskey</span></li><li><span class="amt">1 oz</span><span class="item">Sweet vermouth</span></li><li class="brand"><span class="amt">½ oz</span><span class="item"><span class="hl">J.F. Haden’s Orange Liqueur</span></span></li><li class="brand"><span class="amt">½ oz</span><span class="item"><span class="hl">J.F. Haden’s Espresso Liqueur</span></span></li><li><span class="amt">4 dashes</span><span class="item">Chocolate bitters</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange peel</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Add the whiskey, vermouth, orange liqueur, espresso liqueur and bitters to a mixing glass.</li><li>Fill with ice and stir until well chilled.</li><li>Strain into a coupe.</li><li>Express an orange peel over the drink and drape it on the rim.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">49</span></div>
+</section>
+<section class="page inner recipe" id="orange-6" aria-label="Fernet Orange Fizz" style="--flavor:#E58E4E">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E58E4E"></span>Orange</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jul01.mp4" poster="img/fernet-orange-fizz.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Fernet Orange Fizz video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Orange</p>
+      <h2 class="recipe__title">Fernet Orange Fizz</h2>
+      <p class="recipe__desc">A taste of Buenos Aires: Argentina’s favorite Fernet and cola, brightened with orange liqueur.</p>
+      <div class="recipe__chips"><span class="chip chip--count">3 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">Tall, on ice</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">2 oz</span><span class="item">Fernet</span></li><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Orange Liqueur</span></span></li><li><span class="amt">3 oz</span><span class="item">Premium cola</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>None needed</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Fill a highball glass with ice and stir to chill it.</li><li>Add the Fernet and orange liqueur.</li><li>Top with the cola.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">50</span></div>
+</section>
+<section class="page inner recipe" id="orange-7" aria-label="French 75, Reimagined" style="--flavor:#E58E4E">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E58E4E"></span>Orange</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jun05.mp4" poster="img/french-75-reimagined.jpg" muted loop playsinline autoplay preload="metadata" aria-label="French 75, Reimagined video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Orange</p>
+      <h2 class="recipe__title">French 75, Reimagined</h2>
+      <p class="recipe__desc">Inspired by Paris: gin, orange liqueur and lemon, topped with Prosecco.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Shake</span><span class="chip chip--blush">Topped with bubbles</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li><span class="amt">1 oz</span><span class="item">Gin</span></li><li class="brand"><span class="amt">1 oz</span><span class="item"><span class="hl">J.F. Haden’s Orange Liqueur</span></span></li><li><span class="amt">½ oz</span><span class="item">Fresh lemon juice</span></li><li><span class="amt amt--none"></span><span class="item">Prosecco, to top</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Long lemon-peel spiral</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Place a long lemon-peel spiral inside a champagne flute.</li><li>Shake the gin, orange liqueur and lemon juice with ice.</li><li>Strain into the flute.</li><li>Top with Prosecco.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">51</span></div>
+</section>
+<section class="page inner recipe" id="orange-8" aria-label="Golden Citrus Spritz" style="--flavor:#E58E4E">
+  <div class="runhead"><span class="runhead__left"><span class="dot" style="--flavor:#E58E4E"></span>Orange</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <div class="recipe__top">
+    <video class="recipe__photo recipe__video" src="vid/jun08.mp4" poster="img/golden-citrus-spritz.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Golden Citrus Spritz video"></video>
+    <div class="recipe__intro">
+      <p class="recipe__made">Made with J.F. Haden’s Orange</p>
+      <h2 class="recipe__title">Golden Citrus Spritz</h2>
+      <p class="recipe__desc">Orange liqueur and white port, lengthened with tonic. Light, bitter-sweet and golden.</p>
+      <div class="recipe__chips"><span class="chip chip--count">4 ingredients</span><span class="chip">Build</span><span class="chip chip--blush">On the rocks</span><span class="chip chip--reel">From the reels</span></div>
+      
+    </div>
+  </div>
+  <div class="recipe__bottom">
+    <div class="recipe__ing">
+      <h3 class="label">Ingredients</h3>
+      <ul class="ing"><li class="brand"><span class="amt">2 oz</span><span class="item"><span class="hl">J.F. Haden’s Orange Liqueur</span></span></li><li><span class="amt">1 oz</span><span class="item">White port</span></li><li><span class="amt">½ oz</span><span class="item">Fresh lemon juice</span></li><li><span class="amt amt--none"></span><span class="item">Tonic water, to top</span></li><li><span class="amt amt--none"></span><span class="item">Ice</span></li></ul>
+      <p class="garnish"><span class="label">Garnish</span>Orange wedge</p>
+    </div>
+    <div class="recipe__method">
+      <h3 class="label">Method</h3>
+      <ol class="method"><li>Fill a tumbler with ice.</li><li>Add the orange liqueur, white port and lemon juice.</li><li>Top with tonic water and stir.</li><li>Garnish with an orange wedge.</li></ol>
+      
+    </div>
+  </div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">52</span></div>
+</section>
+<section class="page inner notes" id="notes" aria-label="Notes">
+  <div class="runhead"><span class="runhead__left">Notes</span><span class="runhead__right">J.F. Haden’s Cocktail Book</span></div>
+  <p class="eyebrow">Notes</p>
+  <h2>Your House Recipes</h2>
+  <p class="lede">Found a twist you love? Write it down here.</p>
+  <div class="notecard"><div class="notecard__row"><span class="label">Cocktail</span><span class="rule rule--inline"></span></div>
+<div class="notecard__row"><span class="label">J.F. Haden’s flavor</span><span class="rule rule--inline"></span></div>
+<div class="notecard__cols"><div><span class="label">Ingredients</span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span></div><div><span class="label">Method</span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span></div></div></div><div class="notecard"><div class="notecard__row"><span class="label">Cocktail</span><span class="rule rule--inline"></span></div>
+<div class="notecard__row"><span class="label">J.F. Haden’s flavor</span><span class="rule rule--inline"></span></div>
+<div class="notecard__cols"><div><span class="label">Ingredients</span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span></div><div><span class="label">Method</span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span><span class="rule"></span></div></div></div>
+  <div class="pagefoot"><span>Please enjoy responsibly.</span><span class="folio">53</span></div>
+</section>
+<section class="page back" id="back" aria-label="Back cover">
+  <div class="back__body">
+    <img class="palm" src="img/palm.png" alt="" width="221" height="160">
+    <p class="eyebrow eyebrow--sky">Stock Your Bar</p>
+    <h2>Find J.F. Haden’s Near You</h2>
+    <p>Shop all six flavors, bundles and the J.F. Haden’s shaker online, or find a store near you.</p>
+    <div class="back__qr"><svg class="qr" role="img" aria-label="QR code for tropicaldistillery.com" version="1.1" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg"><path d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM10,1H11V2H10zM13,1H14V2H13zM14,1H15V2H14zM17,1H18V2H17zM18,1H19V2H18zM19,1H20V2H19zM20,1H21V2H20zM21,1H22V2H21zM22,1H23V2H22zM24,1H25V2H24zM27,1H28V2H27zM28,1H29V2H28zM29,1H30V2H29zM30,1H31V2H30zM31,1H32V2H31zM32,1H33V2H32zM33,1H34V2H33zM1,2H2V3H1zM7,2H8V3H7zM11,2H12V3H11zM12,2H13V3H12zM14,2H15V3H14zM15,2H16V3H15zM16,2H17V3H16zM17,2H18V3H17zM18,2H19V3H18zM21,2H22V3H21zM22,2H23V3H22zM27,2H28V3H27zM33,2H34V3H33zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM9,3H10V4H9zM13,3H14V4H13zM14,3H15V4H14zM17,3H18V4H17zM18,3H19V4H18zM19,3H20V4H19zM22,3H23V4H22zM23,3H24V4H23zM25,3H26V4H25zM27,3H28V4H27zM29,3H30V4H29zM30,3H31V4H30zM31,3H32V4H31zM33,3H34V4H33zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM9,4H10V5H9zM10,4H11V5H10zM11,4H12V5H11zM12,4H13V5H12zM13,4H14V5H13zM15,4H16V5H15zM17,4H18V5H17zM20,4H21V5H20zM21,4H22V5H21zM23,4H24V5H23zM24,4H25V5H24zM25,4H26V5H25zM27,4H28V5H27zM29,4H30V5H29zM30,4H31V5H30zM31,4H32V5H31zM33,4H34V5H33zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM9,5H10V6H9zM10,5H11V6H10zM12,5H13V6H12zM14,5H15V6H14zM16,5H17V6H16zM18,5H19V6H18zM19,5H20V6H19zM22,5H23V6H22zM23,5H24V6H23zM24,5H25V6H24zM27,5H28V6H27zM29,5H30V6H29zM30,5H31V6H30zM31,5H32V6H31zM33,5H34V6H33zM1,6H2V7H1zM7,6H8V7H7zM9,6H10V7H9zM10,6H11V7H10zM11,6H12V7H11zM13,6H14V7H13zM15,6H16V7H15zM16,6H17V7H16zM17,6H18V7H17zM21,6H22V7H21zM27,6H28V7H27zM33,6H34V7H33zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM21,7H22V8H21zM23,7H24V8H23zM25,7H26V8H25zM27,7H28V8H27zM28,7H29V8H28zM29,7H30V8H29zM30,7H31V8H30zM31,7H32V8H31zM32,7H33V8H32zM33,7H34V8H33zM9,8H10V9H9zM10,8H11V9H10zM11,8H12V9H11zM15,8H16V9H15zM16,8H17V9H16zM19,8H20V9H19zM22,8H23V9H22zM23,8H24V9H23zM1,9H2V10H1zM3,9H4V10H3zM4,9H5V10H4zM5,9H6V10H5zM6,9H7V10H6zM7,9H8V10H7zM10,9H11V10H10zM13,9H14V10H13zM14,9H15V10H14zM16,9H17V10H16zM18,9H19V10H18zM23,9H24V10H23zM25,9H26V10H25zM27,9H28V10H27zM28,9H29V10H28zM29,9H30V10H29zM30,9H31V10H30zM31,9H32V10H31zM4,10H5V11H4zM5,10H6V11H5zM6,10H7V11H6zM10,10H11V11H10zM13,10H14V11H13zM17,10H18V11H17zM19,10H20V11H19zM20,10H21V11H20zM21,10H22V11H21zM22,10H23V11H22zM24,10H25V11H24zM27,10H28V11H27zM28,10H29V11H28zM30,10H31V11H30zM31,10H32V11H31zM33,10H34V11H33zM2,11H3V12H2zM3,11H4V12H3zM4,11H5V12H4zM5,11H6V12H5zM7,11H8V12H7zM8,11H9V12H8zM10,11H11V12H10zM11,11H12V12H11zM16,11H17V12H16zM17,11H18V12H17zM19,11H20V12H19zM25,11H26V12H25zM27,11H28V12H27zM29,11H30V12H29zM31,11H32V12H31zM32,11H33V12H32zM4,12H5V13H4zM5,12H6V13H5zM15,12H16V13H15zM21,12H22V13H21zM22,12H23V13H22zM25,12H26V13H25zM26,12H27V13H26zM29,12H30V13H29zM30,12H31V13H30zM31,12H32V13H31zM32,12H33V13H32zM2,13H3V14H2zM7,13H8V14H7zM8,13H9V14H8zM10,13H11V14H10zM11,13H12V14H11zM16,13H17V14H16zM19,13H20V14H19zM25,13H26V14H25zM26,13H27V14H26zM28,13H29V14H28zM29,13H30V14H29zM30,13H31V14H30zM1,14H2V15H1zM2,14H3V15H2zM3,14H4V15H3zM5,14H6V15H5zM6,14H7V15H6zM8,14H9V15H8zM9,14H10V15H9zM12,14H13V15H12zM15,14H16V15H15zM16,14H17V15H16zM17,14H18V15H17zM18,14H19V15H18zM21,14H22V15H21zM22,14H23V15H22zM24,14H25V15H24zM27,14H28V15H27zM30,14H31V15H30zM31,14H32V15H31zM32,14H33V15H32zM33,14H34V15H33zM2,15H3V16H2zM3,15H4V16H3zM4,15H5V16H4zM6,15H7V16H6zM7,15H8V16H7zM8,15H9V16H8zM11,15H12V16H11zM15,15H16V16H15zM20,15H21V16H20zM22,15H23V16H22zM25,15H26V16H25zM26,15H27V16H26zM27,15H28V16H27zM28,15H29V16H28zM29,15H30V16H29zM30,15H31V16H30zM32,15H33V16H32zM1,16H2V17H1zM4,16H5V17H4zM6,16H7V17H6zM11,16H12V17H11zM12,16H13V17H12zM14,16H15V17H14zM15,16H16V17H15zM17,16H18V17H17zM19,16H20V17H19zM20,16H21V17H20zM21,16H22V17H21zM22,16H23V17H22zM23,16H24V17H23zM24,16H25V17H24zM26,16H27V17H26zM27,16H28V17H27zM30,16H31V17H30zM31,16H32V17H31zM1,17H2V18H1zM5,17H6V18H5zM6,17H7V18H6zM7,17H8V18H7zM9,17H10V18H9zM10,17H11V18H10zM15,17H16V18H15zM18,17H19V18H18zM20,17H21V18H20zM21,17H22V18H21zM23,17H24V18H23zM24,17H25V18H24zM26,17H27V18H26zM28,17H29V18H28zM29,17H30V18H29zM33,17H34V18H33zM1,18H2V19H1zM3,18H4V19H3zM4,18H5V19H4zM5,18H6V19H5zM6,18H7V19H6zM10,18H11V19H10zM13,18H14V19H13zM17,18H18V19H17zM18,18H19V19H18zM19,18H20V19H19zM20,18H21V19H20zM21,18H22V19H21zM24,18H25V19H24zM26,18H27V19H26zM27,18H28V19H27zM28,18H29V19H28zM30,18H31V19H30zM31,18H32V19H31zM33,18H34V19H33zM2,19H3V20H2zM3,19H4V20H3zM7,19H8V20H7zM8,19H9V20H8zM10,19H11V20H10zM12,19H13V20H12zM15,19H16V20H15zM16,19H17V20H16zM18,19H19V20H18zM21,19H22V20H21zM22,19H23V20H22zM23,19H24V20H23zM26,19H27V20H26zM27,19H28V20H27zM28,19H29V20H28zM29,19H30V20H29zM31,19H32V20H31zM32,19H33V20H32zM1,20H2V21H1zM2,20H3V21H2zM3,20H4V21H3zM5,20H6V21H5zM6,20H7V21H6zM9,20H10V21H9zM14,20H15V21H14zM17,20H18V21H17zM18,20H19V21H18zM19,20H20V21H19zM20,20H21V21H20zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM27,20H28V21H27zM28,20H29V21H28zM29,20H30V21H29zM30,20H31V21H30zM31,20H32V21H31zM3,21H4V22H3zM4,21H5V22H4zM6,21H7V22H6zM7,21H8V22H7zM8,21H9V22H8zM14,21H15V22H14zM15,21H16V22H15zM17,21H18V22H17zM23,21H24V22H23zM24,21H25V22H24zM25,21H26V22H25zM26,21H27V22H26zM28,21H29V22H28zM29,21H30V22H29zM30,21H31V22H30zM1,22H2V23H1zM2,22H3V23H2zM8,22H9V23H8zM9,22H10V23H9zM10,22H11V23H10zM13,22H14V23H13zM14,22H15V23H14zM16,22H17V23H16zM19,22H20V23H19zM23,22H24V23H23zM24,22H25V23H24zM27,22H28V23H27zM30,22H31V23H30zM31,22H32V23H31zM33,22H34V23H33zM1,23H2V24H1zM3,23H4V24H3zM6,23H7V24H6zM7,23H8V24H7zM13,23H14V24H13zM15,23H16V24H15zM16,23H17V24H16zM17,23H18V24H17zM21,23H22V24H21zM22,23H23V24H22zM23,23H24V24H23zM26,23H27V24H26zM29,23H30V24H29zM30,23H31V24H30zM31,23H32V24H31zM32,23H33V24H32zM1,24H2V25H1zM4,24H5V25H4zM6,24H7V25H6zM10,24H11V25H10zM11,24H12V25H11zM12,24H13V25H12zM14,24H15V25H14zM15,24H16V25H15zM16,24H17V25H16zM21,24H22V25H21zM22,24H23V25H22zM29,24H30V25H29zM30,24H31V25H30zM31,24H32V25H31zM33,24H34V25H33zM1,25H2V26H1zM4,25H5V26H4zM5,25H6V26H5zM6,25H7V26H6zM7,25H8V26H7zM8,25H9V26H8zM9,25H10V26H9zM10,25H11V26H10zM11,25H12V26H11zM14,25H15V26H14zM15,25H16V26H15zM16,25H17V26H16zM18,25H19V26H18zM21,25H22V26H21zM23,25H24V26H23zM24,25H25V26H24zM25,25H26V26H25zM26,25H27V26H26zM27,25H28V26H27zM28,25H29V26H28zM29,25H30V26H29zM30,25H31V26H30zM9,26H10V27H9zM10,26H11V27H10zM11,26H12V27H11zM12,26H13V27H12zM14,26H15V27H14zM15,26H16V27H15zM20,26H21V27H20zM21,26H22V27H21zM25,26H26V27H25zM29,26H30V27H29zM31,26H32V27H31zM32,26H33V27H32zM33,26H34V27H33zM1,27H2V28H1zM2,27H3V28H2zM3,27H4V28H3zM4,27H5V28H4zM5,27H6V28H5zM6,27H7V28H6zM7,27H8V28H7zM11,27H12V28H11zM13,27H14V28H13zM14,27H15V28H14zM16,27H17V28H16zM17,27H18V28H17zM19,27H20V28H19zM21,27H22V28H21zM22,27H23V28H22zM24,27H25V28H24zM25,27H26V28H25zM27,27H28V28H27zM29,27H30V28H29zM31,27H32V28H31zM32,27H33V28H32zM1,28H2V29H1zM7,28H8V29H7zM9,28H10V29H9zM10,28H11V29H10zM12,28H13V29H12zM15,28H16V29H15zM16,28H17V29H16zM22,28H23V29H22zM23,28H24V29H23zM24,28H25V29H24zM25,28H26V29H25zM29,28H30V29H29zM30,28H31V29H30zM31,28H32V29H31zM32,28H33V29H32zM33,28H34V29H33zM1,29H2V30H1zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM7,29H8V30H7zM9,29H10V30H9zM10,29H11V30H10zM15,29H16V30H15zM19,29H20V30H19zM20,29H21V30H20zM21,29H22V30H21zM23,29H24V30H23zM25,29H26V30H25zM26,29H27V30H26zM27,29H28V30H27zM28,29H29V30H28zM29,29H30V30H29zM30,29H31V30H30zM32,29H33V30H32zM33,29H34V30H33zM1,30H2V31H1zM3,30H4V31H3zM4,30H5V31H4zM5,30H6V31H5zM7,30H8V31H7zM9,30H10V31H9zM11,30H12V31H11zM13,30H14V31H13zM14,30H15V31H14zM15,30H16V31H15zM16,30H17V31H16zM17,30H18V31H17zM20,30H21V31H20zM21,30H22V31H21zM22,30H23V31H22zM26,30H27V31H26zM29,30H30V31H29zM31,30H32V31H31zM32,30H33V31H32zM33,30H34V31H33zM1,31H2V32H1zM3,31H4V32H3zM4,31H5V32H4zM5,31H6V32H5zM7,31H8V32H7zM9,31H10V32H9zM10,31H11V32H10zM18,31H19V32H18zM19,31H20V32H19zM21,31H22V32H21zM22,31H23V32H22zM23,31H24V32H23zM25,31H26V32H25zM26,31H27V32H26zM27,31H28V32H27zM28,31H29V32H28zM30,31H31V32H30zM1,32H2V33H1zM7,32H8V33H7zM11,32H12V33H11zM12,32H13V33H12zM13,32H14V33H13zM15,32H16V33H15zM17,32H18V33H17zM19,32H20V33H19zM20,32H21V33H20zM21,32H22V33H21zM22,32H23V33H22zM26,32H27V33H26zM29,32H30V33H29zM31,32H32V33H31zM1,33H2V34H1zM2,33H3V34H2zM3,33H4V34H3zM4,33H5V34H4zM5,33H6V34H5zM6,33H7V34H6zM7,33H8V34H7zM9,33H10V34H9zM10,33H11V34H10zM11,33H12V34H11zM13,33H14V34H13zM14,33H15V34H14zM15,33H16V34H15zM17,33H18V34H17zM18,33H19V34H18zM20,33H21V34H20zM23,33H24V34H23zM25,33H26V34H25zM28,33H29V34H28zM32,33H33V34H32z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg>
+      <div><p class="back__url">tropicaldistillery.com</p><p class="small">Scan to find J.F. Haden’s near you.</p></div></div>
+    <div class="back__bottles"><img src="img/bottle-espresso.webp" alt="J.F. Haden’s Espresso" width="206" height="700"><img src="img/bottle-mango.webp" alt="J.F. Haden’s Mango" width="206" height="700"><img src="img/bottle-lychee.webp" alt="J.F. Haden’s Lychee" width="206" height="700"><img src="img/bottle-key-lime.webp" alt="J.F. Haden’s Key Lime Pie" width="206" height="700"><img src="img/bottle-citrus.webp" alt="J.F. Haden’s Citrus" width="206" height="700"><img src="img/bottle-orange.webp" alt="J.F. Haden’s Orange" width="206" height="700"></div>
+  </div>
+  <div class="back__legal">
+    <p>Please enjoy responsibly. Must be 21+ to purchase.</p>
+    <p>© 2026 Tropical Distillery, LLC. Responsible Advertiser: Tropical Distillery, LLC, Miami, Florida.</p>
+  </div>
+  <div class="announce announce--sunset">Miami in a Bottle™</div>
+</section></main><script>
+(function () {
+  var vids = Array.prototype.slice.call(document.querySelectorAll("video"));
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) { vids.forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; }); return; }
+  if (!("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      var v = en.target;
+      if (en.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }
+      else { v.pause(); }
+    });
+  }, { threshold: 0.25 });
+  vids.forEach(function (v) { io.observe(v); });
+})();
+</script><div class="agegate" id="agegate" role="dialog" aria-modal="true" aria-labelledby="ageTitle" hidden>
+  <div class="agegate__card">
+    <img src="img/palm.png" alt="" width="88" height="64">
+    <p class="eyebrow eyebrow--sky">J.F. Haden’s Cocktail Book</p>
+    <h2 id="ageTitle">Are you 21 or older?</h2>
+    <p>You must be of legal drinking age to enter this site.</p>
+    <div class="agegate__btns"><button type="button" class="agegate__no" id="ageNo">No</button><button type="button" class="button" id="ageYes">Yes, I’m 21+</button></div>
+    <p class="agegate__msg" id="ageMsg" hidden>Sorry, you must be 21 or older to visit. Please enjoy responsibly.</p>
+    <p class="agegate__fine">By entering, you confirm you are of legal drinking age in your state.</p>
+  </div>
+</div>
+<script>
+(function () {
+  var KEY = "jfh-age-ok", gate = document.getElementById("agegate"), ok = false;
+  try { var t = Number(localStorage.getItem(KEY)); ok = t && (Date.now() - t) < 30 * 864e5; } catch (e) {}
+  if (ok) return;
+  gate.hidden = false; document.documentElement.style.overflow = "hidden";
+  document.getElementById("ageYes").focus();
+  document.getElementById("ageYes").addEventListener("click", function () {
+    try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+    gate.hidden = true; document.documentElement.style.overflow = "";
+  });
+  document.getElementById("ageNo").addEventListener("click", function () { document.getElementById("ageMsg").hidden = false; });
+})();
+</script></body></html>
